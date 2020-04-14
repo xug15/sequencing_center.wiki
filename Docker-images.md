@@ -23,12 +23,13 @@
 
 ```sh
 # 1. Docker login
-
+docker login
+Username (gangxu):yanglab
+Password :**********
 # 2. tag images
-
+docker tag swr.cn-north-4.myhuaweicloud.com/gangxu/htseq:1.0 yanglab/htseq:1.0
 # 3. push images into Docker cloud.
-
-
+docker push yanglab/htseq:1.0
 ```
 
 
