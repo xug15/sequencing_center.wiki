@@ -2,6 +2,7 @@
 ## Content
 * [Docker images](#Docker-images)
 * [How to upload an image into a docker account.](#How-to-upload-an-image-into-a-docker-account)
+* [How to save docker images](#How-to-save-docker-images)
 
 ------
 
@@ -30,6 +31,12 @@ Password :**********
 docker tag swr.cn-north-4.myhuaweicloud.com/gangxu/htseq:1.0 yanglab/htseq:1.0
 # 3. push images into Docker cloud.
 docker push yanglab/htseq:1.0
+```
+
+## How to save docker images
+```sh
+docker save swr.cn-north-4.myhuaweicloud.com/gangxu/ribocode_ribominer:1.0 | gzip > /home/xugang/singularity_image/huawei_file/images/ribocode_ribominer.tar.gz
+
 ```
 
 
