@@ -1,3 +1,17 @@
+# Docker images
+
+|Docker image name|software|Acount|note|
+| - | - | - | - |
+| swr.cn-north-4.myhuaweicloud.com/gangxu/bowtie12:1.1  |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/samtools2bcftools:1.0   |   |   |   | 
+| wr.cn-north-4.myhuaweicloud.com/gangxu/bedtools:1.0   |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/fastx_toolkit:1.0   |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/cutadapter:1.0   |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/fastqc:1.0  |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/ribocode_ribominer:1.0  |   |   |   | 
+| swr.cn-north-4.myhuaweicloud.com/gangxu/htseq:1.0  |   |   |   | 
+|   |   |   |   | 
+
 
 
 ```sh
