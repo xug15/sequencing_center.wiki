@@ -36,7 +36,7 @@ docker push yanglab/htseq:1.0
 ## How to save docker images
 ```sh
 docker save swr.cn-north-4.myhuaweicloud.com/gangxu/ribocode_ribominer:1.0 | gzip > /home/xugang/singularity_image/huawei_file/images/ribocode_ribominer.tar.gz
-
+docker load -i ribocode_ribominer.tar.gz
 ```
 
 
