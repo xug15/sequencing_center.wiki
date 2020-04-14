@@ -1,4 +1,11 @@
 # Docker images
+## Content
+* Docker images
+* How to upload an image into a docker account.
+
+------
+
+## Docker images
 
 |Docker image name|software|Acount|note|
 | - | - | - | - |
@@ -12,7 +19,17 @@
 | swr.cn-north-4.myhuaweicloud.com/gangxu/fastqc:1.0  | fastqc  |   |   | 
 | swr.cn-north-4.myhuaweicloud.com/gangxu/htseq:1.0  | htseq  |   |   | 
 
+## How to upload an image into a docker account
 
+```sh
+# 1. Docker login
+
+# 2. tag images
+
+# 3. push images into Docker cloud.
+
+
+```
 
 
 
