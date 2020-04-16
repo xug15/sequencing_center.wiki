@@ -39,6 +39,8 @@ service mysqld restart
 ```
 # Hub mysql remove a database
 ```sh
+# Backup file in the
+/lulab/lustre2/xugang/docker_backup/mysql_20200414
 # stop mysql service
 service mysql stop
 # The data storage in the directory
