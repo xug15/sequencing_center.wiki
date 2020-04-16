@@ -2,7 +2,7 @@
 * [Delete database from MySQL](#Delete-database-from-MySQL)
 * [How to migrate a MySQL database between two servers](#How-to-migrate-a-MySQL-database-between-two-servers)
 * [How to start, stop, restart mysqld](#How-to-start-stop-restart-mysqld)
-
+* [Hub mysql remove a database](#Hub-mysql-remove-a-database)
 --------
 
 # Delete database from MySQL
@@ -37,4 +37,13 @@ service mysqld start
 service mysqld stop 
 service mysqld restart
 ```
-
+# Hub mysql remove a database
+```sh
+# stop mysql service
+service mysql stop
+# The data storage in the directory
+ls /var/lib/mysql
+# remove the file.
+rm -rf clipdb2_bk/
+rm -rf clipdb2/
+```
