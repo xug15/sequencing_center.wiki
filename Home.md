@@ -1,4 +1,5 @@
 Welcome to the sequencing_center wiki!
 
-[[Docker images]]
-[[MySQL command]]
+## Linux system problem.
+* [[Docker images]]  
+* [[MySQL command]]
