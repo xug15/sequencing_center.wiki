@@ -1,7 +1,7 @@
 # Content:
 * [Delete database from MySQL](#Delete-database-from-MySQL)
 * [How to migrate a MySQL database between two servers](#How-to-migrate-a-MySQL-database-between-two-servers)
-* [How to stop mysqld](#How-to-stop-mysqld)
+* [How to start, stop, restart mysqld](#How-to-start,-stop,-restart-mysqld)
 
 --------
 
@@ -28,11 +28,13 @@ mysql -u root -p newdatabase < /path/to/newdatabase.sql
 
 ```
 
-# How to stop mysqld
+# How to start, stop, restart mysqld
 ```sh
 which mysqladmin
 #/usr/bin/mysqladmin
 mysqladmin -u root -p shutdown 
-/usr/local/mysql/bin/mysqladmin -u root -p shutdown 
+service mysqld start 
+service mysqld stop 
+service mysqld restart
 ```
 
