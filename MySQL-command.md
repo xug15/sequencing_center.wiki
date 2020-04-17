@@ -52,7 +52,7 @@ docker run --name hub_server8 -p 13022:22 -p 6088:80  -dt  -h hub_server --resta
 
 docker stop hub_server8
 
-docker run --name hub_server9 -p 13022:22 -p 6088:80  -dt  -h hub_server --restart unless-stopped -v /lulab/lustre2/xugang/docker_backup/mysql_20200414:/var/lib/mysql -v  /lulab/lustre2/xugang/docker_backup/app_20200414/app:/app  webdevops/postar2:180603
+docker run --name hub_server9 -p 13022:22 -p 6088:80  -dt  -h hub_server --restart unless-stopped -v /lulab/lustre2/xugang/docker_backup/mysql_20200414:/var/lib/mysql -v  /lulab/lustre2/xugang/docker_backup/app_20200414/app:/app  webdevops/postar2:181124
 万一出问题的恢复
 docker stop hub_server9
 docker start hub_server8
