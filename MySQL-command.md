@@ -48,4 +48,10 @@ ls /var/lib/mysql
 # remove the file.
 rm -rf clipdb2_bk/
 rm -rf clipdb2/
+docker run --name hub_server8 -p 13022:22 -p 6088:80  -dt  -h hub_server --restart unless-stopped -v /lulab/lustre2/xugang/docker_backup/mysql_20200414:/var/lib/mysql  webdevops/postar2:180603
+
+docker stop hub_server8
+
+docker run --name hub_server9 -p 13022:22 -p 6088:80  -dt  -h hub_server --restart unless-stopped -v /lulab/lustre2/xugang/docker_backup/mysql_20200414:/var/lib/mysql  webdevops/postar2:180603
+
 ```
