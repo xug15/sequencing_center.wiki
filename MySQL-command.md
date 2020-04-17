@@ -58,3 +58,10 @@ docker stop hub_server9
 docker start hub_server8
 
 ```
+```sh
+docker exec -ti hub_server9 bash
+chown -R application:application /app
+chown -R 6107:6093 /app
+chown -R mysql:mysql /var/lib/mysql
+ 
+```
