@@ -60,8 +60,9 @@ docker start hub_server8
 ```
 ```sh
 docker exec -ti hub_server9 bash
-chown -R application:application /app
+chown application:application /app
 chown -R 6107:6093 /app
 chown -R mysql:mysql /var/lib/mysql
+docker commit 2feb6c196305 webdevops/postar2:20200417
  
 ```
