@@ -97,4 +97,8 @@ groupadd -g 106 docker_mysql
 # 添加了一个指定gid为106的docker_mysql 用户。
 useradd -u 102 -g docker_mysql docker_mysql
 #添加一个uid 为102的用户，并加入到 docker_mysql组中。
+
+cat /etc/passwd
+docker_mysql:x:102:106::/home/docker_mysql:/bin/bash
+docker_application:x:1000:1000::/home/docker_application:/bin/bash 
 ```
