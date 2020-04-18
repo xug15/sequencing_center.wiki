@@ -88,13 +88,13 @@ ssh root@172.235.81.30
 l0ck****
 #useradd和groupadd两个命令
 
-groupadd -g 1000 application
-# 添加了一个指定gid为1000的application 用户。
-useradd -u 1000 -g application application
-#添加一个uid 为1000的用户，并加入到 application组中。
+groupadd -g 1000 docker_application
+# 添加了一个指定gid为1000的docker_application 用户。
+useradd -u 1000 -g docker_application docker_application
+#添加一个uid 为1000的用户，并加入到 docker_application组中。
 
-groupadd -g 106 mysql
-# 添加了一个指定gid为106的mysql 用户。
-useradd -u 102 -g mysql mysql
-#添加一个uid 为102的用户，并加入到 mysql组中。
+groupadd -g 106 docker_mysql
+# 添加了一个指定gid为106的docker_mysql 用户。
+useradd -u 102 -g docker_mysql docker_mysql
+#添加一个uid 为102的用户，并加入到 docker_mysql组中。
 ```
