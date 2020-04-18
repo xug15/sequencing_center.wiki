@@ -66,3 +66,10 @@ chown -R mysql:mysql /var/lib/mysql
 docker commit 2feb6c196305 webdevops/postar2:20200417
  
 ```
+```sh
+root@hub_server:/# id application
+uid=1000(application) gid=1000(application) groups=1000(application)
+root@hub_server:/# id mysql
+uid=102(mysql) gid=106(mysql) groups=106(mysql)
+
+```
