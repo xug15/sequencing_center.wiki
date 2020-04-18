@@ -67,6 +67,16 @@ docker commit 2feb6c196305 webdevops/postar2:20200417
  
 ```
 ```sh
+#ps aux里有显示
+root@hub_server:/# ps aux
+USER        PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+www-data    139  0.0  0.0 776304  6456 pts/0    Sl   09:28   0:00 apache2 -DFOREGROUND -DAPACHE_LOCK_DIR
+applica+    227  0.0  0.0 696556  8976 pts/0    S    09:28   0:00 php-fpm: pool www
+mysql     48945  0.1  0.8 1437748 585164 pts/0  Sl   09:36   0:02 /usr/sbin/mysqld --basedir=/usr --data
+
+mysql 用户名为mysql
+php 用户名为 application
+
 root@hub_server:/# id application
 uid=1000(application) gid=1000(application) groups=1000(application)
 root@hub_server:/# id mysql
