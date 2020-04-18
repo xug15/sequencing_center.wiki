@@ -82,4 +82,19 @@ uid=1000(application) gid=1000(application) groups=1000(application)
 root@hub_server:/# id mysql
 uid=102(mysql) gid=106(mysql) groups=106(mysql)
 
+exit
+
+ssh root@172.235.81.30
+l0ck****
+#useradd和groupadd两个命令
+
+groupadd -g 1000 application
+# 添加了一个指定gid为1000的application 用户。
+useradd -u 1000 -g application application
+#添加一个uid 为1000的用户，并加入到 application组中。
+
+groupadd -g 106 mysql
+# 添加了一个指定gid为106的mysql 用户。
+useradd -u 102 -g mysql mysql
+#添加一个uid 为102的用户，并加入到 mysql组中。
 ```
