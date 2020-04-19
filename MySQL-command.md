@@ -4,6 +4,7 @@
 * [How to start, stop, restart mysqld](#How-to-start-stop-restart-mysqld)
 * [Hub mysql remove a database](#Hub-mysql-remove-a-database)
 * [Hub how to set the webserver](#Hub-mysql-remove-a-database)
+*[How to clone a database from a mysql](#How-to-clone-a-database-from-a-mysql)
 --------
 
 # Delete database from MySQL
@@ -107,4 +108,13 @@ useradd -u 102 -g docker_mysql docker_mysql
 cat /etc/passwd
 docker_mysql:x:102:106::/home/docker_mysql:/bin/bash
 docker_application:x:1000:1000::/home/docker_application:/bin/bash 
+```
+# How to clone a database from a mysql
+```sh
+>mysql -u root -p
+> CREATE DATABASE classicmodels_backup;
+> SHOW DATABASES
+>mysqldump -u root -p classicmodels > d:\db\classicmodels.sql
+>mysql -u root -p classicmodels_backup < d:\db\classicmodels.sql
+> SHOW TABLES FROM classicmodels_backup;
 ```
