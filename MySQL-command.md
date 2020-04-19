@@ -114,8 +114,7 @@ docker_application:x:1000:1000::/home/docker_application:/bin/bash
 ```sh
 screen -r docker
 docker exec -it hub_server9 bash
->mysql -u root -p
-> CREATE DATABASE classicmodels_backup;
+> mysql -u root -p
 > CREATE DATABASE postar3 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 > SHOW DATABASES
 >mysqldump -u root -p clipdb3 > /app/tmpbk/clipdb3.sql
