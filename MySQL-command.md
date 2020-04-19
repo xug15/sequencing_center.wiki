@@ -4,7 +4,8 @@
 * [How to start, stop, restart mysqld](#How-to-start-stop-restart-mysqld)
 * [Hub mysql remove a database](#Hub-mysql-remove-a-database)
 * [Hub how to set the webserver](#Hub-mysql-remove-a-database)  
-*[How to clone a database from a mysql](#How-to-clone-a-database-from-a-mysql)  
+* [How to clone a database from a mysql](#How-to-clone-a-database-from-a-mysql)  
+
 --------
 
 # Delete database from MySQL
