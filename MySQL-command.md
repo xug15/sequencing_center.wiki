@@ -120,4 +120,9 @@ docker exec -it hub_server9 bash
 >mysqldump -u root -p clipdb3 > /app/tmpbk/clipdb3.sql
 >mysql -u root -p postar3 < /app/tmpbk/clipdb3.sql
 > SHOW TABLES FROM postar3;
+# export table
+mysqldump -u root -padmin clipdb3 yeast_gene > /app/tmpbk/yest_gene.sql;
+# import table
+mysql -u root -padmin postar3 < /app/tmpbk/yest_gene.sql;
+
 ```
