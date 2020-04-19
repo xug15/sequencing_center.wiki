@@ -112,12 +112,13 @@ docker_application:x:1000:1000::/home/docker_application:/bin/bash
 ```
 # How to clone a database from a mysql
 ```sh
-screen -S docker
+screen -r docker
 docker exec -it hub_server9 bash
 >mysql -u root -p
 > CREATE DATABASE classicmodels_backup;
+> CREATE DATABASE postar3 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 > SHOW DATABASES
->mysqldump -u root -p classicmodels > d:\db\classicmodels.sql
->mysql -u root -p classicmodels_backup < d:\db\classicmodels.sql
-> SHOW TABLES FROM classicmodels_backup;
+>mysqldump -u root -p clipdb3 > /app/tmpbk/clipdb3.sql
+>mysql -u root -p postar3 < /app/tmpbk/clipdb3.sql
+> SHOW TABLES FROM postar3;
 ```
