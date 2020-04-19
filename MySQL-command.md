@@ -3,8 +3,8 @@
 * [How to migrate a MySQL database between two servers](#How-to-migrate-a-MySQL-database-between-two-servers)
 * [How to start, stop, restart mysqld](#How-to-start-stop-restart-mysqld)
 * [Hub mysql remove a database](#Hub-mysql-remove-a-database)
-* [Hub how to set the webserver](#Hub-mysql-remove-a-database)
-*[How to clone a database from a mysql](#How-to-clone-a-database-from-a-mysql)
+* [Hub how to set the webserver](#Hub-mysql-remove-a-database)  
+*[How to clone a database from a mysql](#How-to-clone-a-database-from-a-mysql)  
 --------
 
 # Delete database from MySQL
@@ -111,6 +111,8 @@ docker_application:x:1000:1000::/home/docker_application:/bin/bash
 ```
 # How to clone a database from a mysql
 ```sh
+screen
+docker exec -it hub_server9 bash
 >mysql -u root -p
 > CREATE DATABASE classicmodels_backup;
 > SHOW DATABASES
