@@ -112,7 +112,7 @@ docker_application:x:1000:1000::/home/docker_application:/bin/bash
 ```
 # How to clone a database from a mysql
 ```sh
-screen
+screen -S docker
 docker exec -it hub_server9 bash
 >mysql -u root -p
 > CREATE DATABASE classicmodels_backup;
