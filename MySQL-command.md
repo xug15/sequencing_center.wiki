@@ -69,6 +69,9 @@ chown -R mysql:mysql /var/lib/mysql
 docker commit 2feb6c196305 webdevops/postar2:20200417
  
 ```
+
+## 文件挂载在lustrue2上面，会报错的话，是因为没有添加用户。通过下面的方法添加用户。
+
 ```sh
 #ps aux里有显示
 root@hub_server:/# ps aux
