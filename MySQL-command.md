@@ -122,7 +122,19 @@ docker exec -it hub_server9 bash
 > SHOW TABLES FROM postar3;
 # export table
 mysqldump -u root -padmin clipdb3 yeast_gene > /app/tmpbk/yest_gene.sql;
-# import table
+# import table 
 mysql -u root -padmin postar3 < /app/tmpbk/yest_gene.sql;
-
+#export table from clipdb3 
+for i in `cat table.txt`;
+do echo $i;
+echo "mysqldump -u root -padmin clipdb3 ${i} > /app/tmpbk/${i}.sql;";
+mysqldump -u root -padmin clipdb3 ${i} > /app/tmpbk/${i}.sql;
+done;
+# import table into postar3
+for i in `ls|grep sql$`;
+do
+echo ${i};
+echo "mysql -u root -padmin postar3 < /app/tmpbk/${i};";
+mysql -u root -padmin postar3 < /app/tmpbk/${i};
+done
 ```
