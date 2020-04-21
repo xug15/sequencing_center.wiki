@@ -137,4 +137,8 @@ echo ${i};
 echo "mysql -u root -padmin postar3 < /app/tmpbk/${i};";
 mysql -u root -padmin postar3 < /app/tmpbk/${i};
 done
+
+cd /lulab/lustre2/xugang/docker_backup/app_20200414/app/postar2
+sudo cp -r server/ ../postar3/
+sudo cp -r browse ../postar3/
 ```
