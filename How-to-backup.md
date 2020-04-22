@@ -128,7 +128,7 @@ mkdir /home/john/backup_remote   # prepare a backup dir for some remote files
 #!/bin/bash
 
 #0. Define the parameters of rsync
-RSYNC="rsync --stats  --compress --recursive --times --perms --links --delete --max-size=100M --exclude-from=/home/john/excluded_file_list.txt"
+RSYNC="rsync -avz --delete --exclude-from=/home/john/excluded_file_list.txt"
 
 #A. Local backup  
 echo "1. Backup of /home/john/data start at:"
