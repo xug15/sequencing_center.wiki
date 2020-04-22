@@ -131,6 +131,12 @@ RSYNC="rsync -avt  --exclude /home/xugang/postar3_code/backup --exclude /home/xu
 
 $RSYNC
 
+#!/bin/bash
+
+#0. Define the parameters of rsync
+
+rsync -avt  --exclude /Users/xugang/Documents/a-lulab/postar3_code/backup --exclude /Users/xugang/Documents/a-lulab/postar3_code/bootstrap --exclude /Users/xugang/Documents/a-lulab/postar3_code/bootstrap-4.0 --exclude /Users/xugang/Documents/a-lulab/postar3_code/data --exclude /Users/xugang/Documents/a-lulab/postar3_code/help --exclude /Users/xugang/Documents/a-lulab/postar3_code/highcharts-with-google-sheets-master --exclude /Users/xugang/Documents/a-lulab/postar3_code/image --exclude /Users/xugang/Documents/a-lulab/postar3_code/info --exclude /Users/xugang/Documents/a-lulab/postar3_code/motif --exclude /Users/xugang/Documents/a-lulab/postar3_code/motif_bk --exclude /Users/xugang/Documents/a-lulab/postar3_code/perl5 --exclude /Users/xugang/Documents/a-lulab/postar3_code/private --exclude /Users/xugang/Documents/a-lulab/postar3_code/register --exclude /Users/xugang/Documents/a-lulab/postar3_code/rename --exclude /Users/xugang/Documents/a-lulab/postar3_code/result --exclude /Users/xugang/Documents/a-lulab/postar3_code/submission --exclude /Users/xugang/Documents/a-lulab/postar3_code/swf --exclude /Users/xugang/Documents/a-lulab/postar3_code/test  /Users/xugang/Documents/a-lulab/postar3_code/* -e "ssh -p 10000"  xugang@166.111.156.12:/home/xugang/postar3_code
+
 #B. Remote backup 
 echo "2. Backup 166.178.56.20:/home/lulab/john/data/ start at:"
 date
