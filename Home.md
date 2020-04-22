@@ -5,6 +5,7 @@ Welcome to the sequencing_center wiki!
 * [[MySQL command]]  
 * [[Linux command]]  
 * [[How to backup]]  
+* [[How to create a database]]  
 
 ## POSTAR3  data update.
 * [[xixiaochendata]]
