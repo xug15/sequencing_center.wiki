@@ -127,15 +127,9 @@ mkdir /home/john/backup_remote   # prepare a backup dir for some remote files
 ```bash
 #!/bin/bash
 
-#0. Define the parameters of rsync
-RSYNC="rsync -avz --delete --exclude-from=/home/john/excluded_file_list.txt"
+RSYNC="rsync -avt  --exclude /home/xugang/postar3_code/backup --exclude /home/xugang/postar3_code/bootstrap --exclude /home/xugang/postar3_code/bootstrap-4.0 --exclude /home/xugang/postar3_code/data --exclude /home/xugang/postar3_code/help --exclude /home/xugang/postar3_code/highcharts-with-google-sheets-master --exclude /home/xugang/postar3_code/image --exclude /home/xugang/postar3_code/info --exclude /home/xugang/postar3_code/motif --exclude /home/xugang/postar3_code/motif_bk --exclude /home/xugang/postar3_code/perl5 --exclude /home/xugang/postar3_code/private --exclude /home/xugang/postar3_code/register --exclude /home/xugang/postar3_code/rename --exclude /home/xugang/postar3_code/result --exclude /home/xugang/postar3_code/submission --exclude /home/xugang/postar3_code/swf --exclude /home/xugang/postar3_code/test  /home/xugang/postar3_code/*  xugang@172.22.220.20:/lulab/lustre2/xugang/docker_backup/app_20200414/postar3_code"
 
-#A. Local backup  
-echo "1. Backup of /home/john/data start at:"
-date
-$RSYNC /home/john/data/  /home/john/backup_local/
-echo "Backup end at:"
-date
+$RSYNC
 
 #B. Remote backup 
 echo "2. Backup 166.178.56.20:/home/lulab/john/data/ start at:"
