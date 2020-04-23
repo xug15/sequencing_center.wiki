@@ -138,7 +138,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_eQTL.hg38.txt
-#chr	start	end	GTEx_eQTL.tissue_type	0 . tissue_type	eGene(s)	SNV	ref	alt	novel	GTEx_eQTL
+#chr	start	end	GTEx_eQTL.tissue_type	0 . tissue_type	eGene(s)	SNV	ref	alt	novel	GTEx_eQTL	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	
 #22.82 GB
 ```
 
@@ -150,7 +150,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_sQTL.hg38.txt
-#chr	start	end	GTEx_sQTL.tissue_type	0	. tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL
+#chr	start	end	GTEx_sQTL.tissue_type	0	. tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #13.93 GB
 ```
 #### 2. SNVs
@@ -163,7 +163,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.1KG.hg38.txt
-#chr	start	end	AF=EAS,EUR,AFR,AMR,SAS	0	. ref	alt
+#chr	start	end	AF=EAS,EUR,AFR,AMR,SAS	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #25.67 GB
 ```
 
@@ -175,7 +175,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.gnomAD.hg38.txt
-#chr	start	end	AF	0	. ref	alt
+#chr	start	end	AF	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #184.74 GB
 ```
 
@@ -185,10 +185,10 @@ Old:
 
 ```bash
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_SNP/human_RBP_CLIPdb.SNP.gene_annotation.hg38.txt
-#chr	start	end	dbSNP_id	0	. ref	alt
+#chr	start	end	dbSNP_id	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #82.19 GB
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_SNP/human_RBP_eCLIP.SNP.gene_annotation.hg38.txt
-#chr	start	end	dbSNP_id	0	. ref	alt
+#chr	start	end	dbSNP_id	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #16.95 GB
 ```
 
@@ -196,7 +196,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.SNP.gene_annotation.hg38.txt
-#chr	start	end	dbSNP_id	0	. ref	alt
+#chr	start	end	dbSNP_id	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #192.98 GB
 ```
 
@@ -209,10 +209,10 @@ Old:
 
 ```bash
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.TCGA_CancerWES.hg38.txt
-#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
+#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score PMID_24390350
 #5.34 GB
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.TCGA_CancerWES.hg38.txt
-#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
+#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score PMID_24390350
 #2.27 GB
 ```
 
@@ -220,7 +220,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PanTCGA.hg38.txt
-#chr	start	end	PanTCGA	0	. Tumor_type	TCGA_sample_id	SNV	ref	alt	novel	PanTCGA.liftover_GRCh38
+#chr	start	end	PanTCGA	0	. Tumor_type	TCGA_sample_id	SNV	ref	alt	novel	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	PanTCGA.liftover_GRCh38
 #7.04 GB
 ```
 
@@ -232,7 +232,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PCAWG.hg38.txt
-#chr	start	end	PCAWG	0	. Tumor_type	ICGC_sample_ID	SNV	ref	alt	novel	PCAWG.liftover_GRCh38
+#chr	start	end	PCAWG	0	. Tumor_type	ICGC_sample_ID	SNV	ref	alt	novel	PCAWG.liftover_GRCh38	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #4.54 GB
 ```
 
@@ -244,7 +244,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.CCLE.hg38.txt
-#chr	start	end	CCLE	0	. Tumor_type	CCLE_sample_ID	SNV	ref	alt	novel	CCLE.liftover_GRCh38
+#chr	start	end	CCLE	0	. Tumor_type	CCLE_sample_ID	SNV	ref	alt	novel	CCLE.liftover_GRCh38	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #2.17 GB
 ```
 
@@ -256,10 +256,10 @@ Old:
 
 ```bash
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.GWASdb2.hg38.txt
-#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
+#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #84.6 MB
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.GWASdb2.hg38.txt
-#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
+#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #17.1 MB
 ```
 
@@ -267,7 +267,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GWAS_Catalog.hg38.txt
-#chr	start	end	GWAS_Catalog	0	. GWAS_trait	GWAS_trait	NA	SNV	NA	NA	PMID_XXXXXXXX
+#chr	start	end	GWAS_Catalog	0	. GWAS_trait	GWAS_trait	NA	SNV	NA	NA	PMID_XXXXXXXX	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #66.4 MB
 ```
 
@@ -279,7 +279,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.denovo_db.hg38.txt
-#chr	start	end	denovo_db	0	. Phenotype	Phenotype	SNV	ref	alt	novel	PMID_XXXXXXXX
+#chr	start	end	denovo_db	0	. Phenotype	Phenotype	SNV	ref	alt	novel	PMID_XXXXXXXX	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #389.0 MB
 ```
 ##### 2.3 ClinVar
@@ -288,10 +288,10 @@ Old:
 
 ```bash
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	disease_ClinVar_1	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
+#chr	start	end	disease_ClinVar_1	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	
 #217.6 MB
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	disease_ClinVar_2	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
+#chr	start	end	disease_ClinVar_2	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	
 #101.1 MB
 ```
 
@@ -299,7 +299,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	ClinVar	0	. Clinical_significance	novel	novel	SNV	ref	alt	ClinVar
+#chr	start	end	ClinVar	0	. Clinical_significance	novel	novel	SNV	ref	alt	ClinVar	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #1.46 GB
 ```
 
@@ -310,10 +310,10 @@ Old:
 
 ```bash
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_crosstalk/human_RBP_CLIPdb.RNAediting.gene_annotation.hg38.txt
-#chr	start	end		human_RNAediting_XXX	0	strand 	Tissue_type	Editing_level
+#chr	start	end		human_RNAediting_XXX	0	strand 	Tissue_type	Editing_level	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #874.4 MB
 /BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_crosstalk/human_RBP_eCLIP.RNAediting.gene_annotation.hg38.txt
-#chr	start	end		human_RNAediting_XXX	0	strand 	Tissue_type	Editing_level
+#chr	start	end		human_RNAediting_XXX	0	strand 	Tissue_type	Editing_level	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #109.3 MB
 ```
 
@@ -321,7 +321,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_RNA_editing.hg38.txt
-#chr	start	end		GTEx_RNA_editing	0	strand 	Tissue_type	Editing_level
+#chr	start	end		GTEx_RNA_editing	0	strand 	Tissue_type	Editing_level	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #7.30 GB
 ```
 #### **RNA-Structure module (New module)** 
@@ -333,7 +333,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.CRS.hg38.txt
-#chr	start	end		CRS	0	strand 	ID	Sequence	Structure
+#chr	start	end		CRS	0	strand 	ID	Sequence	Structure	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #1.57 GB
 
 ```
