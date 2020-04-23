@@ -1,5 +1,8 @@
 # content
 
+* [MySQL table](#MySQL-table)
+* [Data update](#Data-updatee)
+
 # MySQL table
 * Human  
 
@@ -115,7 +118,7 @@
 | human_tess                                |     |     |
 | human_translatome_name                    |     |     |
 
-### Data update
+# Data update
 
 #### **1. Functional variants** 
 
