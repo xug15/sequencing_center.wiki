@@ -6,21 +6,21 @@
 # MySQL table
 * Human  
 
-|Table name|     Upload file|  overwrite / combine    |
+|Table name|     Upload file|  overwrite / combine /delete / add   |
 |-|   -  |   -     |
 | human_GO                                  |     |     |
 | human_GO_new                              |     |     |
 | human_RBP_clipdb_COSMIC                   |     |     |
-| human_RBP_clipdb_CancerWES                |     |     |
+| human_RBP_clipdb_CancerWES                |human_RBP_CLIPdb_eCLIP.gene_annotation.PanTCGA.hg38|  overwrite  |
 | human_RBP_clipdb_CancerWGS                |     |     |
-| human_RBP_clipdb_ClinVar                  |     |     |
+| human_RBP_clipdb_ClinVar                  |human_RBP_CLIPdb_eCLIP.gene_annotation.ClinVar.hg38| overwrite   |
 | human_RBP_clipdb_Compare                  |     |     |
 | human_RBP_clipdb_ConSeq                   |     |     |
 | human_RBP_clipdb_ConStructure             |     |     |
-| human_RBP_clipdb_GWASdb2                  |     |     |
-| human_RBP_clipdb_RNAediting               |     |     |
+| human_RBP_clipdb_GWASdb2                  |human_RBP_CLIPdb_eCLIP.gene_annotation.GWAS_Catalog.hg38| overwite   |
+| human_RBP_clipdb_RNAediting               |human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_RNA_editing.hg38|  overwite   |
 | human_RBP_clipdb_RNAmod                   |     |     |
-| human_RBP_clipdb_SNP                      |     |     |
+| human_RBP_clipdb_SNP                      |human_RBP_CLIPdb_eCLIP.SNP.gene_annotation.hg38|  overwite   |
 | human_RBP_clipdb_Splicing                 |     |     |
 | human_RBP_clipdb_miRNApredict             |     |     |
 | human_RBP_clipdb_miRNAvalidate            |     |     |
@@ -39,16 +39,16 @@
 | human_RBP_deepbind_miRNApredict           |     |     |
 | human_RBP_deepbind_miRNAvalidate          |     |     |
 | human_RBP_eclip_COSMIC                    |     |     |
-| human_RBP_eclip_CancerWES                 |     |     |
-| human_RBP_eclip_CancerWGS                 |     |     |
-| human_RBP_eclip_ClinVar                   |     |     |
+| human_RBP_eclip_CancerWES                 |     |  delete  |
+| human_RBP_eclip_CancerWGS                 |     | delete |
+| human_RBP_eclip_ClinVar                   |     | delete |
 | human_RBP_eclip_Compare                   |     |     |
 | human_RBP_eclip_ConSeq                    |     |     |
 | human_RBP_eclip_ConStructure              |     |     |
-| human_RBP_eclip_GWASdb2                   |     |     |
-| human_RBP_eclip_RNAediting                |     |     |
+| human_RBP_eclip_GWASdb2                   |     | delete |
+| human_RBP_eclip_RNAediting                |     | delete |
 | human_RBP_eclip_RNAmod                    |     |     |
-| human_RBP_eclip_SNP                       |     |     |
+| human_RBP_eclip_SNP                       |     | delete |
 | human_RBP_eclip_Splicing                  |     |     |
 | human_RBP_eclip_miRNApredict              |     |     |
 | human_RBP_eclip_miRNAvalidate             |     |     |
@@ -117,9 +117,17 @@
 | human_pip                                 |     |     |
 | human_tess                                |     |     |
 | human_translatome_name                    |     |     |
+| human_GTEx_eQTL                           | human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_eQTL.hg38 |  add   |
+| human_GTEx_sQTL                           | human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_sQTL.hg38 |  add   |
+| human_PCAWG                               | human_RBP_CLIPdb_eCLIP.gene_annotation.PCAWG.hg38 |  add   |
+| human_CCLE                                | human_RBP_CLIPdb_eCLIP.gene_annotation.CCLE.hg38 |  add   |
+| human_denovo_mutations                    | human_RBP_CLIPdb_eCLIP.gene_annotation.denovo_db.hg38 |  add   |
+| human_1KG                                | human_RBP_CLIPdb_eCLIP.gene_annotation.1KG.hg38 |  add   |
+| human_conserved_RNA_structures     | human_RBP_CLIPdb_eCLIP.gene_annotation.CRS.hg38 |  add   |
+
 
 # Data update
-
+#### **RNA-Variation module** 
 #### **1. Functional variants** 
 
 ##### 1.1 GTEx eQTL
@@ -145,137 +153,9 @@ Update:
 #chr	start	end	GTEx_sQTL.tissue_type	0	. tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL
 #13.93 GB
 ```
+#### 2. SNVs
 
-##### 1.3 ClinVar
-
-Old:
-
-```bash
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	disease_ClinVar_1	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
-#217.6 MB
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	disease_ClinVar_2	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
-#101.1 MB
-```
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.ClinVar.hg38.txt
-#chr	start	end	ClinVar	0	. Clinical_significance	novel	novel	SNV	ref	alt	ClinVar
-#1.46 GB
-```
-
-#### 2. Cancer somatic mutations
-
-##### 2.1 PanTCGA
-
-Old: 
-
-```bash
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.TCGA_CancerWES.hg38.txt
-#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
-#5.34 GB
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.TCGA_CancerWES.hg38.txt
-#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
-#2.27 GB
-```
-
-```bash
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.CancerWGS.hg38.txt
-#chr	start	end	disease_CancerWGS_XXXXXXX	0	. Cancer_type	Tissue_type	TCGA_sample_id	SNV	ref	alt	PMID_23945592
-#2.38 GB
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.CancerWGS.hg38.txt
-#chr	start	end	disease_CancerWGS_XXXXXXX	0	. Cancer_type	Tissue_type	TCGA_sample_id	SNV	ref	alt	PMID_23945592
-#897.1 MB
-```
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PanTCGA.hg38.txt
-#chr	start	end	PanTCGA	0	. Tumor_type	TCGA_sample_id	SNV	ref	alt	novel	PanTCGA.liftover_GRCh38
-#7.04 GB
-```
-
-##### 2.2 PCAWG
-
-Old: None
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PCAWG.hg38.txt
-#chr	start	end	PCAWG	0	. Tumor_type	ICGC_sample_ID	SNV	ref	alt	novel	PCAWG.liftover_GRCh38
-#4.54 GB
-```
-
-##### 2.3 CCLE
-
-Old: None
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.CCLE.hg38.txt
-#chr	start	end	CCLE	0	. Tumor_type	CCLE_sample_ID	SNV	ref	alt	novel	CCLE.liftover_GRCh38
-#2.17 GB
-```
-
-##### 2.4 COSMIC
-
-Old:
-
-```bash
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.COSMIC.txt
-#chr	start	end	disease_COSMIC_XXXXXX	0	. Cancer_type	Carcinoma	Score	SNV	ref	alt	COSMIC_Mutant
-#3.19 G
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.COSMIC.hg38.txt
-#chr	start	end	disease_COSMIC_XXXXXX	0	. Cancer_type	Carcinoma	Score	SNV	ref	alt	COSMIC_Mutant
-#1.55 G
-```
-
-Update: None
-
-#### 3. Disease-associated variants
-
-##### 3.1 GWAS Catalog
-
-Old:
-
-```bash
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.GWASdb2.hg38.txt
-#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
-#84.6 MB
-/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.GWASdb2.hg38.txt
-#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
-#17.1 MB
-```
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GWAS_Catalog.hg38.txt
-#chr	start	end	GWAS_Catalog	0	. GWAS_trait	GWAS_trait	NA	SNV	NA	NA	PMID_XXXXXXXX
-#66.4 MB
-```
-
-##### 3.2 De novo mutations
-
-Old: None
-
-Update:
-
-```bash
-/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.denovo_db.hg38.txt
-#chr	start	end	denovo_db	0	. Phenotype	Phenotype	SNV	ref	alt	novel	PMID_XXXXXXXX
-#389.0 MB
-```
-
-#### 4. SNPs
-
-##### 4.1 1000 Genomes
+##### 2.1 1000 Genomes
 
 Old: None
 
@@ -287,7 +167,7 @@ Update:
 #25.67 GB
 ```
 
-##### 4.2 gnomAD
+##### 2.2 gnomAD
 
 Old: None
 
@@ -299,7 +179,7 @@ Update:
 #184.74 GB
 ```
 
-##### 4.3 NCBI_SNP
+##### 2.3 dbSNP
 
 Old:
 
@@ -320,7 +200,111 @@ Update:
 #192.98 GB
 ```
 
-#### 5. RNA editing
+#### **RNA-Disease module** 
+#### **1. Cancer somatic mutations**
+
+##### 1.1 PanTCGA
+
+Old: 
+
+```bash
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.TCGA_CancerWES.hg38.txt
+#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
+#5.34 GB
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.TCGA_CancerWES.hg38.txt
+#chr	start	end	TCGA_CancerWES_XXXXXXX	0	. Disease TCGA_sample_id	SNV	ref	alt dbSNP_id PMID_24390350
+#2.27 GB
+```
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PanTCGA.hg38.txt
+#chr	start	end	PanTCGA	0	. Tumor_type	TCGA_sample_id	SNV	ref	alt	novel	PanTCGA.liftover_GRCh38
+#7.04 GB
+```
+
+##### 1.2 PCAWG
+
+Old: None
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PCAWG.hg38.txt
+#chr	start	end	PCAWG	0	. Tumor_type	ICGC_sample_ID	SNV	ref	alt	novel	PCAWG.liftover_GRCh38
+#4.54 GB
+```
+
+##### 1.3 CCLE
+
+Old: None
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.CCLE.hg38.txt
+#chr	start	end	CCLE	0	. Tumor_type	CCLE_sample_ID	SNV	ref	alt	novel	CCLE.liftover_GRCh38
+#2.17 GB
+```
+
+#### **2. Disease-associated variants**
+
+##### 2.1 GWAS Catalog
+
+Old:
+
+```bash
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.GWASdb2.hg38.txt
+#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
+#84.6 MB
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.GWASdb2.hg38.txt
+#chr	start	end	disease_GWASdb2_XXXXX	0	. Tissue	Cancer_type	P-value	dbSNP_id	ref	alt	PMID_XXXXXXXX
+#17.1 MB
+```
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GWAS_Catalog.hg38.txt
+#chr	start	end	GWAS_Catalog	0	. GWAS_trait	GWAS_trait	NA	SNV	NA	NA	PMID_XXXXXXXX
+#66.4 MB
+```
+
+##### 2.2 De novo mutations
+
+Old: None
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.denovo_db.hg38.txt
+#chr	start	end	denovo_db	0	. Phenotype	Phenotype	SNV	ref	alt	novel	PMID_XXXXXXXX
+#389.0 MB
+```
+##### 2.3 ClinVar
+
+Old:
+
+```bash
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_eCLIP.gene_annotation.ClinVar.hg38.txt
+#chr	start	end	disease_ClinVar_1	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
+#217.6 MB
+/BioII/zhuyumin/backup/POSTAR2/database/human_hg38/human_disease/human_RBP_CLIPdb.gene_annotation.ClinVar.hg38.txt
+#chr	start	end	disease_ClinVar_2	0	. Disease Classified_criteria	Pathogenic	SNV	ref	alt PMID_24234437	
+#101.1 MB
+```
+
+Update:
+
+```bash
+/BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.ClinVar.hg38.txt
+#chr	start	end	ClinVar	0	. Clinical_significance	novel	novel	SNV	ref	alt	ClinVar
+#1.46 GB
+```
+
+#### **RNA-Crosstalk module** 
+#### 1. RNA editing
 
 Old:
 
@@ -340,8 +324,8 @@ Update:
 #chr	start	end		GTEx_RNA_editing	0	strand 	Tissue_type	Editing_level
 #7.30 GB
 ```
-
-#### 6. Conserved RNA structures (CRSs)
+#### **RNA-Structure module (New module)** 
+#### 1. Conserved RNA structures (CRSs)
 
 Old: None
 
