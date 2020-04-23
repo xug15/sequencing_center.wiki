@@ -1,7 +1,8 @@
 # content
 
 # MySQL table
-* Human
+* Human  
+
 |Table name|     Upload file|  overwrite / combine    |
 |-|   -  |   -     |
 | human_GO                                  |     |     |
