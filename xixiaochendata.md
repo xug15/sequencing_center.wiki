@@ -138,7 +138,7 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_eQTL.hg38.txt
-#chr	start	end	GTEx_eQTL.tissue_type	0 . tissue_type	eGene(s)	SNV	ref	alt	novel	GTEx_eQTL	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	
+#chr	start	end	GTEx_eQTL.tissue_type	0 . tissue_type	eGene(s)	SNV	ref	alt	novel	GTEx_eQTL	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
 #22.82 GB
 ```
 
@@ -150,7 +150,8 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_sQTL.hg38.txt
-#chr	start	end	GTEx_sQTL.tissue_type	0	. tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
+#chr	start	end	GTEx_sQTL.tissue_type	0	. tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
+#22.82 GB
 #13.93 GB
 ```
 #### 2. SNVs
@@ -163,7 +164,8 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.1KG.hg38.txt
-#chr	start	end	AF=EAS,EUR,AFR,AMR,SAS	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
+#chr	start	end	AF=EAS,EUR,AFR,AMR,SAS	0	. ref	alt	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
+#22.82 GB
 #25.67 GB
 ```
 
@@ -175,7 +177,8 @@ Update:
 
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.gnomAD.hg38.txt
-#chr	start	end	AF	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
+#chr	start	end	AF	0	. ref	alt	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
+#22.82 GB
 #184.74 GB
 ```
 
