@@ -151,7 +151,6 @@ Update:
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.GTEx_sQTL.hg38.txt
 #chr	start	end	GTEx_sQTL.tissue_type	zero	dot tissue_type	Intron(s)	SNV	ref	alt	novel	GTEx_sQTL	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
-#22.82 GB
 #13.93 GB
 ```
 #### 2. SNVs
@@ -165,7 +164,6 @@ Update:
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.1KG.hg38.txt
 #chr	start	end	AF=EAS,EUR,AFR,AMR,SAS	zero	dot ref	alt	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
-#22.82 GB
 #25.67 GB
 ```
 
@@ -178,7 +176,6 @@ Update:
 ```bash
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.gnomAD.hg38.txt
 #chr	start	end	AF	zero	dot ref	alt	chr	start	end	myIDRBP	sthRBP	strandRBP	RBP	protocol	tissueType	rawData	score
-#22.82 GB
 #184.74 GB
 ```
 
@@ -202,6 +199,7 @@ Update:
 #chr	start	end	dbSNP_id	0	. ref	alt	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #192.98 GB
 ```
+Website table: RNA -> Variation -> SNPs within RBP binding sites
 
 #### **RNA-Disease module** 
 #### **1. Cancer somatic mutations**
@@ -226,6 +224,7 @@ Update:
 #chr	start	end	PanTCGA	0	. Tumor_type	TCGA_sample_id	SNV	ref	alt	novel	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score	PanTCGA.liftover_GRCh38
 #7.04 GB
 ```
+Website table: RNA -> Disease -> Cancer TCGA whole-exome SNVs within RBP binding sites (change Table name: Pan Cancer Atlas whole-exome SNVs within RBP binding sites)
 
 ##### 1.2 PCAWG
 
@@ -237,6 +236,7 @@ Update:
 /BioII/xixiaochen/project/POSTAR3/human_hg38/human_RBP_CLIPdb_eCLIP.gene_annotation.PCAWG.hg38.txt
 #chr	start	end	PCAWG	0	. Tumor_type	ICGC_sample_ID	SNV	ref	alt	novel	PCAWG.liftover_GRCh38	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #4.54 GB
+
 ```
 
 ##### 1.3 CCLE
@@ -250,6 +250,7 @@ Update:
 #chr	start	end	CCLE	0	. Tumor_type	CCLE_sample_ID	SNV	ref	alt	novel	CCLE.liftover_GRCh38	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #2.17 GB
 ```
+
 
 #### **2. Disease-associated variants**
 
@@ -273,6 +274,7 @@ Update:
 #chr	start	end	GWAS_Catalog	0	. GWAS_trait	GWAS_trait	NA	SNV	NA	NA	PMID_XXXXXXXX	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #66.4 MB
 ```
+Website table: RNA -> Disease -> GWAS SNPs within RBP binding sites
 
 ##### 2.2 De novo mutations
 
@@ -305,6 +307,7 @@ Update:
 #chr	start	end	ClinVar	0	. Clinical_significance	novel	novel	SNV	ref	alt	ClinVar	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #1.46 GB
 ```
+Website table: RNA -> Disease -> ClinVar SNPs within RBP binding sites
 
 #### **RNA-Crosstalk module** 
 #### 1. RNA editing
@@ -327,6 +330,8 @@ Update:
 #chr	start	end		GTEx_RNA_editing	0	strand 	Tissue_type	Editing_level	chr	start	end	name	0	strand	RBP	CLIP-seq_tech,peak_calling_method	cell_line_or_tissue	data_accession	score
 #7.30 GB
 ```
+RNA -> Crosstalk -> RNA editing within RBP binding sites
+
 #### **RNA-Structure module (New module)** 
 #### 1. Conserved RNA structures (CRSs)
 
