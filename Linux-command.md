@@ -23,7 +23,4 @@ chmod 600 ~/.ssh/config
 
 #ServerAliveInterval 30 #表示每30秒去给服务端发起一次请求消息（这个设置好就行了）
 #ServerAliveCountMax 20 #表示最大连续尝试连接次数（这个基本不用设置）
-
-
-
 ```
