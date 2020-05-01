@@ -2,7 +2,8 @@
 
 ## Content
 * [sed for replace](#sed-for-replace)
-* [超时断开](#超时断开)
+* [超时断开](#超时断开)  
+* [server port](#server-port)  
 
 ------
 
@@ -27,4 +28,19 @@ chmod 600 ~/.ssh/config
 如果是自己的服务器，可以改/etc/ssh/sshd_config，然后通过systemctl restart sshd重启sshd:
 ClientAliveInterval 120
 ClientAliveCountMax 720
+```
+
+# server port
+
+```sh
+@所有人
+大家好，
+
+我们启用新的IP远程登录实验室机器，大家看看会不会更稳定一些，有问题请反馈给我或者徐港： 
+cnode: 
+ssh {user}@166.111.156.18 -p 10000
+hub: 
+ssh {user}@166.111.156.18 -p 10010
+docer4web: 
+ssh {user}@166.111.156.18 -p 13022
 ```
