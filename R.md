@@ -24,3 +24,11 @@ dev.off()
 
 summary(x)
 ```
+```r
+args<-commandArgs(TRUE)
+Then you can refer to the arguments passed as args[1], args[2] etc.
+```
+Then run
+```sh
+Rscript myscript.R arg1 arg2 arg3
+```
