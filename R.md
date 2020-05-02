@@ -20,7 +20,7 @@ MacBook-Pro:Downloads xugang$ Rscript rscript file 1,2 3,4 case,control
 > # rna vector
 > rnavector=as.integer(unlist(strsplit(args[3],",")))
 > # label
-> label=args[4]
+> label=unlist(strsplit(args[4],","))
 >
 > print(filename)
 [1] "file"
