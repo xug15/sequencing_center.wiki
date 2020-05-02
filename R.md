@@ -39,3 +39,34 @@ Then run
 ```sh
 Rscript rscript file 1,2 3,4 case,control
 ```
+
+```r
+library(xtail)
+lbxd=read.table('/WORK/teaching/project/xuzhiyu/b4-count/heat.counter',header=T,row.name=1)
+mrna=lbxd[,c(4,6,2)]
+rpf=lbxd[,c(3,5,1)]
+condition=c("control","control","heat")
+test.results=xtail(mrna,rpf,condition,bins=1000,threads=2)
+summary(test.results)
+
+#
+test.tab=resultsTable(test.results);
+head(test.tab,5)
+
+write.table(test.tab,"/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heat_results.txt",quote=F,sep="\t");
+
+# Visualization
+pdf('/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatFC.pdf',width=6,height=4,paper='special')
+lbxfc=plotFCs(test.results)
+dev.off()
+write.table(lbxfc$resultsTable,"/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatfc_results.txt",quote=F,sep="\t");
+
+pdf('/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatRs.pdf',width=6,height=4,paper='special')
+lbxrs=plotRs(test.results)
+dev.off()
+write.table(lbxrs$resultsTable,"/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatrs_results.txt",quote=F,sep="\t");
+
+pdf('/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatvolcano.pdf',width=6,height=4,paper='special')
+volcanoPlot(test.results)
+dev.off()
+```
