@@ -4,6 +4,7 @@
 * [sed for replace](#sed-for-replace)
 * [超时断开](#超时断开)  
 * [server port](#server-port)  
+* [关闭ip](#关闭ip)  
 
 ------
 
@@ -44,3 +45,39 @@ ssh {user}@166.111.156.18 -p 10010
 docer4web: 
 ssh {user}@166.111.156.18 -p 13022
 ```
+# 关闭ip
+```sh
+#我已经通过ifdown em3 命令关闭29了
+ifdown em3
+#我已经编辑了如下脚本让em3 （29端口）启动时不自动开：
+vi /etc/sysconfig/network-scripts/ifcfg-em3 ： 
+ONBOOT="yes"   --》 ONBOOT="no"
+
+TYPE="Ethernet"
+BOOTPROTO="none"
+DEFROUTE="yes"
+IPV4_FAILURE_FATAL="no"
+IPV6INIT="yes"
+IPV6_AUTOCONF="yes"
+IPV6_DEFROUTE="yes"
+IPV6_FAILURE_FATAL="no"
+IPV6_ADDR_GEN_MODE="stable-privacy"
+NAME="em3"
+UUID="80bedc3a-ab2f-4ce5-be6e-93b818ea95a9"
+DEVICE="em3"
+ONBOOT="no"
+#zhn20add
+DNS1=166.111.8.28
+DNS2=166.111.8.29
+#add
+IPADDR=166.111.156.29
+PREFIX=24
+GATEWAY=166.111.156.1
+IPV6_PEERDNS=yes
+IPV6_PEERROUTES=yes
+IPV6_PRIVACY=no
+
+```
+
+
+
