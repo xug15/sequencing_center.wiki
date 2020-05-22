@@ -13,7 +13,7 @@ cat /proc/cpuinfo| grep "cpu cores"| uniq
 #查看总逻辑核数
 cat /proc/cpuinfo| grep "processor"| wc -l
 
-cat /proc/cpuinfo|grep cpu
+cat /proc/cpuinfo|grep 'model name'
 
 
 ```
