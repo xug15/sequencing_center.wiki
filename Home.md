@@ -6,6 +6,7 @@ Welcome to the sequencing_center wiki!
 * [[Linux command]]  
 * [[How to backup]]  
 * [[How to create a database]]  
+* [[CPU Memery]]  
 
 ## Bioinformatic languages
 
