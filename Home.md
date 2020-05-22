@@ -7,6 +7,7 @@ Welcome to the sequencing_center wiki!
 * [[How to backup]]  
 * [[How to create a database]]  
 * [[CPU Memery]]  
+* [[How to mount]]
 
 ## Bioinformatic languages
 
