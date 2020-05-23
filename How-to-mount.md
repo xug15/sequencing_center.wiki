@@ -39,4 +39,23 @@ tmpfs                                          13G     0   13G   0% /run/user/61
 tmpfs                                          13G     0   13G   0% /run/user/7077
 172.235.81.13:/BioII                          998T  815T  183T  82% /BioII
 
+#BioII加到 /etc/fstab了，以后启动会自动加载，不用手动了
+[xugang@cnode ~]$ cat /etc/fstab
+
+#
+# /etc/fstab
+# Created by anaconda on Thu Mar 29 19:23:15 2018
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk'
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
+#
+/dev/mapper/centos-root /                       ext4    defaults,usrquota        1 1
+UUID=65af1217-1f4c-4012-a2d2-100237a16709 /boot                   xfs     defaults        0 0
+/dev/mapper/centos-home /home                   ext4    defaults,usrquota        1 2
+/dev/mapper/centos-swap swap                    swap    defaults        0 0
+172.235.81.30@tcp:/lustre /lulab/lustre2	lustre	localflock	0 0
+172.0.0.100:/ifs/data/400Tfor20Nodes/GenomicsDatabase	/C_Share/GenomicsDatabase nfs	vers=3	0 0
+172.22.220.98:/data 	/databackup	nfs	vers=3 0 0
+172.235.81.13:/BioII   /BioII 		nfs	vers=3 0 0
+
 ```
