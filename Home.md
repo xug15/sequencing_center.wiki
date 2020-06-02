@@ -9,6 +9,7 @@ Welcome to the sequencing_center wiki!
 * [[CPU Memery]]  
 * [[How to mount]]
 * [[Linux add user]]
+* [[auto password]]
 
 ## Bioinformatic languages
 
