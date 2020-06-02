@@ -11,4 +11,11 @@ sudo passwd liuhaiming
 id -u foo
 # check user group id
 id -g foo
+
+# 1、修改foo用户的uid
+usermod -u 2005 foo
+
+# 2、修改foo组的gid
+groupmod -g 3000 foo
+
 ```
