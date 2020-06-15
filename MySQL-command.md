@@ -22,6 +22,10 @@ DROP DATABASE [IF EXISTS] database_name;
 
 # How to migrate a MySQL database between two servers
 ```sh
+mysqldump -u root -p database_name table_name > table.sql
+```
+
+```sh
 # perform a mysql dump;
 mysqldump -u root -p --opt [database name] > [database name].sql
 # copy the database
