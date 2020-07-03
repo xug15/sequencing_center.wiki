@@ -18,6 +18,10 @@ usermod -u 2005 foo
 # 2、修改foo组的gid
 groupmod -g 3000 foo
 
+
+# 在docker组里面加用户
+usermod -a -G docker geek
+
 # 在组999添加用户 
 groupadd -g 999 stone1
 
