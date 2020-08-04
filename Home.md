@@ -18,5 +18,6 @@ Welcome to the sequencing_center wiki!
 
 ## Website
 * [[web basic]]  
+* [[Disable browse web file]]  
 * [[xixiaochendata]]
 * [[Move hub database to 27]]
