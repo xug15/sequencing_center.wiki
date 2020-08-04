@@ -1,5 +1,6 @@
 # Disable browse web file
-## The best way to do this is disable it with webserver apache2. In my Ubuntu 14.X - open /etc/apache2/apache2.conf change from
+
+The best way to do this is disable it with webserver apache2. In my Ubuntu 14.X - open /etc/apache2/apache2.conf change from
 
 ```sh
 <Directory /var/www/>
