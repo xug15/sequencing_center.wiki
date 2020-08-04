@@ -16,7 +16,7 @@ Welcome to the sequencing_center wiki!
 * [[R]]
 
 
-## POSTAR3  data update.
+## Website
 * [[web basic]]  
 * [[xixiaochendata]]
 * [[Move hub database to 27]]
