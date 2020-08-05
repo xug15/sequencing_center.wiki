@@ -284,6 +284,24 @@ var content=$.ajax({
 ```
 
 ```js
+<table id = "pageBindingsites_uniq" class="table table-striped">
+<thead>
+
+<tr>
+<?php
+head_uniq($selectType,$table);
+?>
+</tr>
+</thead>
+<tbody>
+
+
+
+
+
+</tbody>
+</table>
+
 
 function tableBody_uniq (RBP,tableName,species,type,anno,row,data,index){
                 var myIndex = 1;
