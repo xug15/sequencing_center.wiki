@@ -282,3 +282,40 @@ var content=$.ajax({
     }
 
 ```
+
+```js
+
+function tableBody_uniq (RBP,tableName,species,type,anno,row,data,index){
+                var myIndex = 1;
+                if ((type == 'clipdb')||(type == 'eclip')||(type == 'pip')||(type == 'deepbind'))
+                        myIndex++;
+                if (type == 'deepbind')
+                        $('td', row).eq(0).html('<a target="_blank" href="http://tools.genes.toronto.edu/deepbind/'+data[0]+'">'+data[0]+'</a>');
+                        switch (species)
+                        {
+                        case "human":
+                                //alert("http://asia.ensembl.org/"+species+"/Gene/Summary?g="+data[1]);
+                                $('td', row).eq(myIndex).html('<a target="_blank" href="http://asia.ensembl.org/'+species+'/Gene/Summary?g='+data[myIndex]+'">'+data[myIndex]+'</a>');
+                                break;
+                        case "mouse":
+                                $('td', row).eq(myIndex).html('<a target="_blank" href="http://asia.ensembl.org/'+species+'/Gene/Summary?g='+data[myIndex]+'">'+data[myIndex]+'</a>');
+                        break; 
+                        }
+}
+$('#pageBindingsites_uniq').DataTable({
+                                data: $.parseJSON(response_uniq),
+                                "createdRow": function ( row, data, index ) 
+                                {
+                                        tableBody_uniq(RBP,tableName,species,selectType,anno,row,data,index);
+                                },
+                                dom: 'Bfrtip',
+                                buttons: [
+                                {
+                                        extend: 'csv',
+                                        text: 'Export data to CSV file'
+                                }
+                                ],
+                                "deferRender" :true
+                });
+//<datatable end>
+```
