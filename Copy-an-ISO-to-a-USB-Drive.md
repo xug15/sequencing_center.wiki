@@ -1,5 +1,16 @@
 # How to Copy an ISO to a USB Drive from Mac OS X with dd
 
+```sh
+# check the disk name.
+df -h 
+# unmount the disk
+diskutil unmount /dev/disk5s2
+# write the file into the flash disk
+sudo dd if=~/Downloads/ubuntu-20.04.1-desktop-amd64.iso of=/dev/disk5s2 bs=1m
+
+```
+
+
 Jun 5, 2015 - 90 Comments
 
 Terminal in OS XIf you have downloaded an ISO image of another operating system, say Ubuntu Linux or Windows 10, and you wish to turn that ISO image file into a bootable USB installer drive using a USB flash drive or USB key, you’ll find the most reliable way to copy or ‘burn’ the ISO to that target USB volume is by turning to the command line of Mac OS X. There are alternative solutions, but this command line approach using dd requires no third party downloads, it is quite fast, and is consistently reliable in producing bootable volumes out of ISO files.
