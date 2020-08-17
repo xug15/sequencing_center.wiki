@@ -10,6 +10,7 @@ Welcome to the sequencing_center wiki!
 * [[How to mount]]
 * [[Linux add user]]
 * [[auto password]]
+* [[修改内网静态IP]]
 
 ## Bioinformatic languages
 
