@@ -3,7 +3,7 @@
 # delete the user if exits.
 sudo userdel -rf liuhaiming
 # add user
-sudo useradd -m /home/test test
+sudo useradd -md /home/test test
 sudo useradd -u 7109 -g 6093 liuhaiming
 # set password
 sudo passwd liuhaiming
