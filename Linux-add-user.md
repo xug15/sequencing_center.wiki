@@ -25,4 +25,7 @@ usermod -a -G docker geek
 # 在组999添加用户 
 groupadd -g 999 stone1
 
+# 添加sudo 权限
+usermod -aG sudo surao
+
 ```
