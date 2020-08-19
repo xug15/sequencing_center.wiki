@@ -7,7 +7,7 @@ setwd('/home/test')
 data=read.table('/home/test/merge.counter',sep="\t",row.names=c(1),header=T)
 # rpf and rna
 mrna=data[,c(1,2,3,4)]
-rpf=data[,c[5,6,7,8]]
+rpf=data[,c(5,6,7,8)]
 
 condition <- c("control","control","treat","treat")
 test.results <- xtail(mrna,rpf,condition,bins=100)
