@@ -128,11 +128,19 @@ sudo mount /dev/sdb1 /data
 查看sdb1的UUID
 ```sh
 $ sudo blkid
+/dev/sda2: UUID="12b1f72c-dd6d-431b-b742-250d0e4f2a11" TYPE="ext4" PARTUUID="ad8da44f-a3e5-436b-9dde-6136aae35d75"
+/dev/loop0: TYPE="squashfs"
+/dev/loop1: TYPE="squashfs"
+/dev/loop2: TYPE="squashfs"
+/dev/loop3: TYPE="squashfs"
+/dev/loop4: TYPE="squashfs"
+/dev/sda1: UUID="2DD0-6D9D" TYPE="vfat" PARTLABEL="EFI System Partition" PARTUUID="58f2deed-29e5-4bb5-aeac-cafe8cab1822"
+/dev/sdb1: UUID="4326e56a-983c-4b6c-804a-0568ffa1313e" TYPE="ext4" PARTUUID="d733d733-01"
 ```
 添加UUID到/etc/fstab 添加UUID=4326e56a-983c-4b6c-804a-0568ffa1313e /data ext4 defaults,errors=remount-ro 0 1到/etc/fstab 其中UUID后面跟sdb1的UUID 重启
 
 ```sh
-rebooot
+reboot
 ```
 
 
