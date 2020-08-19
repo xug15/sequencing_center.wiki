@@ -26,3 +26,13 @@ The Docker service needs to be setup to run at startup. To do so, type in each c
 sudo systemctl start docker
 sudo systemctl enable docker
 ```
+
+管理员需要取得hub的账户密码。
+```sh
+sudo useradd -m -d /home/username username
+sudo passwd username
+```
+管理员需要获取 hub 中 docker 的使用权限。
+```sh
+sudo usermod -aG docker username
+```
