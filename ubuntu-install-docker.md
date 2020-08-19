@@ -19,10 +19,10 @@ Step 3: Install Docker on Ubuntu 18.04
 To install Docker on Ubuntu, in the terminal window enter the command:
 ```sh
 sudo apt install docker.io
-```sh
+```
 Step 4: Start and Automate Docker
 The Docker service needs to be setup to run at startup. To do so, type in each command followed by enter:
 ```sh
 sudo systemctl start docker
 sudo systemctl enable docker
-```sh
+```
