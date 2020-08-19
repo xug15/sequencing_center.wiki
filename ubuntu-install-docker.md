@@ -35,4 +35,5 @@ sudo passwd username
 管理员需要获取 hub 中 docker 的使用权限。
 ```sh
 sudo usermod -aG docker username
+sudo chmod 666 /var/run/docker.sock
 ```
