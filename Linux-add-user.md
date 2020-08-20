@@ -20,6 +20,17 @@ usermod -u 2005 foo
 groupmod -g 3000 foo
 
 
+
+```
+## group
+```sh
+创建test组
+sudo groupadd test  
+查看所有的组
+groupmod    
+ 删除test组
+sudo groupdel test  
+
 # 在docker组里面加用户
 usermod -a -G docker geek
 
