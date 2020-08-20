@@ -42,4 +42,9 @@ usermod -aG sudo surao
 
 chgrp -R seqlab dirname/filename
 
+ sudo chgrp workgroup work/    ##将work目录交给workgroup组
+ sudo chmod g+rwx work/        ##增加workgroup组对work的读写执行权限
+ sudo chmod o-rwx work/        ##撤销其他用户对其的读写执行权限
+ sudo chown tom work/   
+
 ```
