@@ -40,4 +40,6 @@ groupadd -g 999 stone1
 # 添加sudo 权限
 usermod -aG sudo surao
 
+chgrp -R seqlab dirname/filename
+
 ```
