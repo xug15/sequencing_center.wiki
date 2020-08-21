@@ -2,7 +2,7 @@
 ```sh
 DB_AWS_ZONE=('us-east-2a', 'us-west-1a', 'eu-central-1a')
  
-for zone in "${DB_AWS_ZONE[@]}"
+for zone in "${DB_AWS_ZONE[@]}";
 do
   echo " $zone, please wait ..."
 done
@@ -10,9 +10,9 @@ done
 
 # simple
 ```sh
-for i in 1 2 3 4 5 .. 10
+for i in 1 2 3 4 5 10 ;
 do
-	echo ${i}:
+	echo ${i};
 
 done
 ```
