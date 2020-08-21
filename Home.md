@@ -14,6 +14,7 @@ Welcome to the sequencing_center wiki!
 * [[Ubuntu16.04挂载新硬盘并格式化硬盘]]
 * [[Burn iso into flash disk]]
 * [[xtail]]
+* [[bash loop if]]
 
 ## Bioinformatic languages
 
