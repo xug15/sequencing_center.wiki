@@ -1,0 +1,19 @@
+# R code.
+
+```r
+data("mtcars")
+my_data <- mtcars[, c(1,3,4,5,6,7)]
+# print the first 6 rows
+head(my_data, 6)
+res <- cor(my_data)
+round(res, 2)
+cor(my_data, use = "complete.obs")
+
+```
+# excel 绘图
+
+* 选择 heatmap 区域，选择条件格式。
+* 选择色阶，其他规则，三色刻度，最小值，数字，设置最小值，颜色：#052c5c ；中间值，数字，0，#fefcfa ；最大值，数字，1 颜色 #730c20
+* 选择1，0.8 两格，然后往下拖。
+
+
