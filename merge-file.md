@@ -1,5 +1,6 @@
 
 ```sh
+# sample name.
 name=(riboseq_L4h riboseq_Dark RNAseq_L4h RNAseq_Dark riboseq_L4h_2 riboseq_Dark_2 RNAseq_L4h_2 RNAseq_Dark_2)
 head='gene'
 for i in ${name[@]};
@@ -7,7 +8,7 @@ do
  head+=" ${i}";
 done
 echo -e $head >merge.counter;
-
+# file with name add .count
 begin1=${name[0]};
 begin2=${name[1]};
 name2=("${name[@]:2}");
