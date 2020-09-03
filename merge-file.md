@@ -3,6 +3,8 @@
 #!/bin/bash
 # sample name.
 name=(riboseq_L4h riboseq_Dark RNAseq_L4h)
+# file name
+file_name=(riboseq_L4h.txt riboseq_Dark.txt RNAseq_L4h.txt)
 # set the gene column
 head='gene'
 # paste each column name.
@@ -12,7 +14,7 @@ do
 done
 # export the header into the merge.counter.
 echo -e $head >merge.counter;
-file_name=(riboseq_L4h.txt riboseq_Dark.txt RNAseq_L4h.txt)
+
 # file with name add .count
 # extract the first and second elements.
 begin1=${file_name[0]};
