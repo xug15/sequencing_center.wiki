@@ -1,5 +1,6 @@
 
 ```sh
+#!/bin/bash
 # sample name.
 name=(riboseq_L4h riboseq_Dark RNAseq_L4h)
 # set the gene column
@@ -39,7 +40,7 @@ sed -i 's/ \+/\t/g' merge.counter
 # remove the lines with ___
 grep -v '^__' merge.counter > merge.counter2
 # rename the file.
-mv merge.counter2 light.counter 
+mv merge.counter2 merge.counter 
 ```
 
 
