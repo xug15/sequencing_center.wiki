@@ -15,6 +15,7 @@ Welcome to the sequencing_center wiki!
 * [[Burn iso into flash disk]]
 * [[bash loop if]]
 * [[merge file]] 
+* [[md5sum]]
 
 ## Bioinformatic languages
 
