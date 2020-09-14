@@ -1,0 +1,1 @@
+tar c dir | md5sum
