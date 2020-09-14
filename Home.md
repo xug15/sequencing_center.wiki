@@ -21,7 +21,8 @@ Welcome to the sequencing_center wiki!
 
 * [[R]]  
 * [[xtail]]
-* [[correlation]]  
+* [[correlation]]
+* [[R file path]]  
 
 
 ## Website
