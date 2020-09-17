@@ -62,6 +62,13 @@ ip addr show
 ip addr del 1.1.1.2/24 dev eth2
 
 ```
+查看网卡
+```sh
+sudo lshw -class network -short
+# 查看网卡上网
+ip route
+
+ ```
 
 
 
