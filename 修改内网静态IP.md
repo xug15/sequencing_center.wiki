@@ -57,7 +57,11 @@ sudo netplan apply
 ip addr show
 
 ```
+# 删除IP
+```sh
+ip addr del 1.1.1.2/24 dev eth2
 
+```
 
 
 
