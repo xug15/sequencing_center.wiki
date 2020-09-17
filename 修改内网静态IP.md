@@ -69,6 +69,15 @@ sudo lshw -class network -short
 ip route
 
  ```
+# DHCP  open
+```sh
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: yes
+```
 
 
 
