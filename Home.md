@@ -23,6 +23,7 @@ Welcome to the sequencing_center wiki!
 * [[xtail]]
 * [[correlation]]
 * [[R file path]]  
+* [[R order dataframe by column.]]  
 
 
 ## Website
