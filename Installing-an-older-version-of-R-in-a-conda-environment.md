@@ -9,6 +9,19 @@ First we create a new environment:
 ```sh
 > conda create -n myRenv3_4 anaconda
 ```
+
+ 
+
+# To activate this environment, use
+```sh
+     $ conda activate myRenv3_4
+```
+
+# To deactivate an active environment, use
+```sh
+    $ conda deactivate
+```
+
 and then switch to the new environment with:
 ```sh
 > source activate myRenv3_4
