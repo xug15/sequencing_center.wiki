@@ -24,6 +24,7 @@ Welcome to the sequencing_center wiki!
 * [[correlation]]
 * [[R file path]]  
 * [[R order dataframe by column.]]  
+* [[r install]]
 
 
 ## Website
