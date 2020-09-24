@@ -17,7 +17,7 @@ To confirm we have this running properly we can ask where the pip command will r
 ```sh
 > which pip
 /anaconda/envs/myRenv3_4/bin/pip
-```sh
+```
 Note that R is not installed by default inside the environment:
 ```sh
 > which R
