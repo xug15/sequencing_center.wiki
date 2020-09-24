@@ -25,3 +25,52 @@ install.packages("ggplot2",
              repos = c("http://rstudio.org/_packages",
                        "http://cran.rstudio.com"))
 ```
+```sh
+$ sudo apt update 
+$ sudo apt upgrade
+
+Install annocanda3
+
+$ sudo apt install python3-pip python3-dev
+$ sudo -H pip3 install --upgrade pip
+
+打开端口8888
+
+sudo ufw enable 
+sudo ufw allow 8888 
+sudo ufw statue
+
+Status: active
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW       Anywhere
+8888                       ALLOW       Anywhere
+22/tcp (v6)                ALLOW       Anywhere (v6)
+8888 (v6)                  ALLOW       Anywhere (v6)
+
+
+ss -plnt
+
+安装 jupyter.
+
+python -m pip install --upgrade
+pip python -m pip install jupyter 
+
+下载安装R
+https://mran.microsoft.com/download
+
+在R中安装这些包。
+
+install.packages('IRkernel') 
+IRkernel::installspec(user = FALSE) 
+
+设置jupyter 密码
+
+jupyter notebook password
+
+启动jupyter.
+jupyter notebook --ip 0.0.0.0 --port 8888 
+```
+
+
