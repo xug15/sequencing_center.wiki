@@ -25,6 +25,7 @@ Welcome to the sequencing_center wiki!
 * [[R file path]]  
 * [[R order dataframe by column.]]  
 * [[r install]]
+* [[R old version install bioconductor]]
 
 
 ## Website
