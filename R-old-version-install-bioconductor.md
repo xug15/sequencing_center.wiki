@@ -78,6 +78,7 @@ python -m
 pip install --upgrade
 pip python -m 
 pip install jupyter 
+pip uninstall jupyter
 
 下载安装R
 https://mran.microsoft.com/download
