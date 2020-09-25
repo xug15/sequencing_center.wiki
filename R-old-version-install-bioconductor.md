@@ -24,6 +24,13 @@ apt list \*microsoft-r\*
 install.packages("ggplot2",
              repos = c("http://rstudio.org/_packages",
                        "http://cran.rstudio.com"))
+
+cat("Setting Seattle repository")
+r = getOption("repos") 
+r["CRAN"] = "http://rstudio.org/_package"
+options(repos = r)
+rm(r)
+
 ```
 ```sh
 $ sudo apt update 
