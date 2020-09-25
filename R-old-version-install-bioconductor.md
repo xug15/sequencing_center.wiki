@@ -1,3 +1,9 @@
+# R install packages.
+
+```R
+install.packages('package_name', dependencies=TRUE, repos='http://cran.rstudio.com/')
+```
+
 # R old version install bioconductor
 
 ```sh
