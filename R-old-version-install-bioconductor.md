@@ -74,8 +74,10 @@ ss -plnt
 
 安装 jupyter.
 
-python -m pip install --upgrade
-pip python -m pip install jupyter 
+python -m 
+pip install --upgrade
+pip python -m 
+pip install jupyter 
 
 下载安装R
 https://mran.microsoft.com/download
