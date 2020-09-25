@@ -1,5 +1,9 @@
 # R install packages.
 
+```sh
+sudo apt-get install libxmu-dev libxmu-headers freeglut3-dev libxext-dev libxi-dev
+```
+
 ```R
 install.packages('package_name', dependencies=TRUE, repos='http://cran.rstudio.com/')
 install.packages('ggplot2', dependencies=TRUE, repos='http://cran.rstudio.com/')
