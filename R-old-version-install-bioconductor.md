@@ -101,6 +101,21 @@ jupyter notebook --ip 0.0.0.0 --port 8888
 pip uninstall jupyter
 sudo rm -rf /usr/local/share/jupyter
 pip install jupyter
+
+
+
+# Can I suggest that you use
+
+jupyter --data-dir
+# find the file
+/home/xugang/.local/share/jupyter/kernels/ir/kernel.json
+
+{
+  "argv": ["/usr/bin/R", "--slave", "-e", "IRkernel::main()", "--args", "{connection_file}"],
+  "display_name": "R",
+  "language": "R"
+}
+# edit R
 ```
 
 
