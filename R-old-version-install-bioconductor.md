@@ -92,6 +92,7 @@ IRkernel::installspec(user = FALSE) 
 jupyter notebook password
 
 启动jupyter.
+cd /home/xugang
 jupyter notebook --ip 0.0.0.0 --port 8888 
 ```
 
