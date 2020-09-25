@@ -2,6 +2,11 @@
 
 ```R
 install.packages('package_name', dependencies=TRUE, repos='http://cran.rstudio.com/')
+install.packages('ggplot2', dependencies=TRUE, repos='http://cran.rstudio.com/')
+install.packages('BiocManage', dependencies=TRUE, repos='http://cran.rstudio.com/')
+BiocManager::install("edgeR")
+
+
 ```
 
 # R old version install bioconductor
