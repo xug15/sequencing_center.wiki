@@ -17,6 +17,13 @@ apt list \*microsoft-r\*
  yum erase microsoft-r-server-mro-x.x 		#(CentOS/RHEL systems))
  apt-get remove microsoft-r-server-mro-x.x	# (Ubuntu systems)
  zypper remove microsoft-r-server-mro-x.x	# (SLES systems)
+
+dpkg --purge microsoft-r-open-mro-4.0.2
+sudo dpkg --purge microsoft-r-open-mro-3.5.3
+
+sudo dpkg --remove --force-remove-reinstreq microsoft-r-open-mkl-3.3
+sudo dpkg --remove --purge --force-remove-reinstreq microsoft-r-open-mro-3.5.3
+
 ```
 
 # R install from repos.
