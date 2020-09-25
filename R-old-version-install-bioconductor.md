@@ -95,6 +95,12 @@ jupyter notebook password
 启动jupyter.
 cd /home/xugang
 jupyter notebook --ip 0.0.0.0 --port 8888 
+
+
+#
+pip uninstall jupyter
+sudo rm -rf /usr/local/share/jupyter
+pip install jupyter
 ```
 
 
