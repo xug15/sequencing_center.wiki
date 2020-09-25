@@ -5,6 +5,8 @@ sudo apt-get install libxmu-dev libxmu-headers freeglut3-dev libxext-dev libxi-d
 sudo apt-get install gfortran
 sudo apt install build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
 sudo apt-get install r-cran-jpeg
+sudo apt install -y libudunits2-0 libudunits2-dev
+
 ```
 
 ```R
