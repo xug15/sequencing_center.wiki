@@ -15,6 +15,7 @@ install.packages('ggplot2', dependencies=TRUE, repos='http://cran.rstudio.com/')
 install.packages('BiocManage', dependencies=TRUE, repos='http://cran.rstudio.com/')
 BiocManager::install("edgeR")
 BiocManager::install("ggbio")
+BiocManager::install("DEseq2")
 
 
 ```
