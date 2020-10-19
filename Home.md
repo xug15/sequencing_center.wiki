@@ -16,6 +16,7 @@ Welcome to the sequencing_center wiki!
 * [[bash loop if]]
 * [[merge file]] 
 * [[md5sum]]
+* [[function paramter]]
 
 ## Bioinformatic languages
 
