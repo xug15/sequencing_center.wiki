@@ -78,6 +78,20 @@ network:
     enp0s3:
       dhcp4: yes
 ```
+# centos 6.4
+```sh
+vi /etc/sysconfig/network-scripts/ifcfg-em1
 
+DEVICE=em1
+TYPE=Ethernet
+ONBOOT=yes
+BOOTPROTO=none
+IPADDR=192.168.3.205
+NETMASK=255.255.0.0
+GATEWAY=192.168.3.1
+DNS1=166.111.8.28
+
+service network restart
+```
 
 
