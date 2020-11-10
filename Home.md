@@ -34,6 +34,7 @@ Welcome to the sequencing_center wiki!
 * [[r install]]
 * [[R old version install bioconductor]] install R packages.
 * [[apply method]]
+* [[R function]] 
  
 
 
