@@ -29,6 +29,7 @@ Welcome to the sequencing_center wiki!
 * [[R old version install bioconductor]] install R packages.
 * [[edgeR]] 
 * [[stouffer]]
+* [[PCA]] 
 
 
 ## Website
