@@ -33,6 +33,7 @@ Welcome to the sequencing_center wiki!
 * [[R order dataframe by column.]]  
 * [[r install]]
 * [[R old version install bioconductor]] install R packages.
+* [[apply method]]
  
 
 
