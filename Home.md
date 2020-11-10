@@ -20,16 +20,20 @@ Welcome to the sequencing_center wiki!
 
 ## Bioinformatic languages
 
-* [[R]]  
+### Pipeline
 * [[xtail]]
 * [[correlation]]
+* [[edgeR]] 
+* [[stouffer]]
+* [[PCA]]
+
+### R system
+* [[R]]  
 * [[R file path]]  
 * [[R order dataframe by column.]]  
 * [[r install]]
 * [[R old version install bioconductor]] install R packages.
-* [[edgeR]] 
-* [[stouffer]]
-* [[PCA]] 
+ 
 
 
 ## Website
