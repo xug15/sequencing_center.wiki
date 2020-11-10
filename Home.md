@@ -28,7 +28,7 @@ Welcome to the sequencing_center wiki!
 * [[PCA]]
 
 ### R system
-* [[R]]  
+* [[R module]]  
 * [[R file path]]  
 * [[R order dataframe by column.]]  
 * [[r install]]
