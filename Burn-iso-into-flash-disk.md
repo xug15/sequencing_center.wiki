@@ -22,8 +22,9 @@ to get the current list of devices
 Insert your flash media
 
 Run diskutil list again and determine the device node assigned to your flash media (e.g. /dev/disk2)
+Run 
 ```sh
-Run diskutil unmountDisk /dev/diskN 
+diskutil unmountDisk /dev/diskN 
 ```
 (replace N with the disk number from the last command - in the previous example, N would be 2)
 
