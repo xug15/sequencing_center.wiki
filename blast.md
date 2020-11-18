@@ -1,8 +1,10 @@
 # blast
 ## 1. make database.
 ```sh
+# make nucletide.
+makeblastdb -in file_name -input_type fasta -title databasename -dbtype nucl -out output
 
-makeblastdb -in file_name -input_type fasta -title databasename -dbtype nucl  
-makeblastdb -in file_name -input_type fasta -title databasename -dbtype prot  
+# make peptied.  
+makeblastdb -in file_name -input_type fasta -title databasename -dbtype prot -out output  
 
 ```
