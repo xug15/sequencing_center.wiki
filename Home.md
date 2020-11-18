@@ -26,6 +26,7 @@ Welcome to the sequencing_center wiki!
 * [[edgeR]] 
 * [[stouffer]]
 * [[PCA]]
+* [[blast]]  
 
 ### R system
 * [[R module]]  
