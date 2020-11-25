@@ -38,6 +38,7 @@ Welcome to the sequencing_center wiki!
 * [[apply method]]
 * [[R function]] 
 * [[barplot without border and color]]  
+* [[r paste]]  
 
 ### perl system 
 
