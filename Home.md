@@ -36,8 +36,10 @@ Welcome to the sequencing_center wiki!
 * [[R old version install bioconductor]] install R packages.
 * [[apply method]]
 * [[R function]] 
- 
 
+### perl system 
+
+* [[max]]
 
 ## Website
 * [[web basic]]  
