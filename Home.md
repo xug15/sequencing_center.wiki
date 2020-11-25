@@ -17,6 +17,7 @@ Welcome to the sequencing_center wiki!
 * [[merge file]] 
 * [[md5sum]]
 * [[function paramter]]
+* [[bash string split]]  
 
 ## Bioinformatic languages
 
@@ -42,6 +43,8 @@ Welcome to the sequencing_center wiki!
 
 * [[max]]  
 * [[perl for loop]]  
+
+### 
 
 ## Website
 * [[web basic]]  
