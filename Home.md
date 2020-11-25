@@ -40,7 +40,8 @@ Welcome to the sequencing_center wiki!
 
 ### perl system 
 
-* [[max]]
+* [[max]]  
+* [[perl for loop]]  
 
 ## Website
 * [[web basic]]  
