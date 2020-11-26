@@ -18,6 +18,7 @@ Welcome to the sequencing_center wiki!
 * [[md5sum]]
 * [[function paramter]]
 * [[bash string split]]  
+*[[bash replace string]]  
 
 ## Bioinformatic languages
 
