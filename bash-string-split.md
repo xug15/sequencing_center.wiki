@@ -10,12 +10,5 @@ done
 
 ```sh
 array=($(ls|grep err))
-
-
 echo ${array[@]}
-
-for i in "${array[@]}";
-do
-        echo $i;
-done
 ```
