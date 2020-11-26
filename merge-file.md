@@ -1,3 +1,42 @@
+```sh
+array=($(ls|grep err))
+
+
+#echo ${array[@]}
+
+head='gene'
+
+for i in "${array[@]}";
+do
+	#echo $i;
+	head+=":${i}";
+done
+
+echo -e $head > merge.txt
+# file with name add .count
+# extract the first and second elements.
+begin1=${array[0]};
+begin2=${array[1]};
+# array remove the first and second element.
+array2=("${array[@]:2}");
+# join the frist and second file.
+join -t ':' ${begin1} ${begin2} > merge.tmp
+# use the loop to join each file into the merge file.
+for i in ${array2[@]};
+do
+#echo ${i};
+join -t ':' merge.tmp ${i} >>merge.tmp2;
+mv merge.tmp2 merge.tmp
+done
+# merge header and
+cat merge.txt merge.tmp > merge2.tmp;
+# delete the merge.tmp file.
+rm merge.tmp merge.txt
+# rename the file.
+mv merge2.tmp merge.tsv
+# replace plates with blanks.
+sed -i 's/:/\t/g' merge.tsv
+```
 
 ```sh
 #!/bin/bash
