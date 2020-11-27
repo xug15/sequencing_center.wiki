@@ -29,6 +29,7 @@ Welcome to the sequencing_center wiki!
 * [[stouffer]]
 * [[PCA]]
 * [[blast]]  
+* [[star genome]]  
 
 ### R system
 * [[R module]]  
