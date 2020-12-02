@@ -47,6 +47,7 @@ Welcome to the sequencing_center wiki!
 * [[max]]  
 * [[perl for loop]]  
 * [[Perl substring]]  
+* [[perl variable as variable]]  
 
 ### 
 
