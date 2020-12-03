@@ -19,6 +19,7 @@ Welcome to the sequencing_center wiki!
 * [[function paramter]]
 * [[bash string split]]  
 * [[bash replace string]]  
+* [[bash cut sort]]  
 
 ## Bioinformatic languages
 
