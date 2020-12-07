@@ -28,8 +28,16 @@ done
 # if 
 
 ```sh
+file
 FILE=/etc/resolv.conf
 if [ -f "$FILE" ]; then
     echo "$FILE exists."
 fi
+
+dictory
+FILE=/etc
+if [ -d "$FILE" ]; then
+    echo "$FILE exists."
+fi
+
 ```
