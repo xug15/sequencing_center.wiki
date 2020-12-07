@@ -34,6 +34,13 @@ if [ -f "$FILE" ]; then
     echo "$FILE exists."
 fi
 
+if [ -f "$FILE" ]; then
+    echo "$FILE exists."
+else
+echo "$FILE not exists."
+fi
+
+
 dictory
 FILE=/etc
 if [ -d "$FILE" ]; then
