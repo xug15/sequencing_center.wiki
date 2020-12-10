@@ -5,7 +5,11 @@ IN='ab;cd;ef;ge;'
 IFS=';' read -ra ADDR <<< "$IN"
 for i in "${ADDR[@]}"; do
     # process "$i"
+echo $i;
 done
+
+echo ${ADDR[0]}
+
 ```
 # ls to array.
 
