@@ -23,7 +23,9 @@ name=$(echo $i|rev | cut -f 1 -d '/' | rev| cut -f 1 -d '.');
 #!/bin/bash
 firstString="I love Suzi and Marry"
 secondString="Sara"
-echo "${firstString/Suzi/$secondString}"    
+echo "${firstString/Suzi/$secondString}"  
+name="${i/Aligned.sortedByCoord/:}";
+echo $name  
 # prints 'I love Sara and Marry'
 ```
 
