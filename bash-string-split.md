@@ -12,3 +12,8 @@ done
 array=($(ls|grep err))
 echo ${array[@]}
 ```
+
+```sh
+name=$(echo $i|rev | cut -f 1 -d '/' | rev| cut -f 1 -d '.');
+        echo $name;
+```
