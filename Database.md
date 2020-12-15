@@ -10,4 +10,6 @@ Expression Database of Human Long non-coding RNAs
 gene regulatory networks  
 
 [GEPIA](http://gepia.cancer-pku.cn/)  
+a web server for cancer and normal gene expression profiling and interactive analyses  
+
 [GEPIA2](http://gepia2.cancer-pku.cn/)   
