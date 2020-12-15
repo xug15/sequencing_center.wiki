@@ -18,7 +18,12 @@ Mass Spectrometry cancer [Title/Abstract]) AND (("Nature"[Journal] OR"Nature com
 # [GEO](https://www.ncbi.nlm.nih.gov/gds)
 
 ```sh
+CRC cell line 
+SW48，SW480，HCT-8，HCT-116，caco-2
+
 (Ribosome profiling[Title]) AND HCT[Title]
+(Ribosome profiling[Title]) AND SW[Title]
+(Ribosome profiling[Title]) AND caco[Title]
 
 ```
 
