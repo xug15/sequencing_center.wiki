@@ -1,7 +1,13 @@
 # Database for cancer and normal gene expression 
 
-[GEPIA](http://gepia.cancer-pku.cn/)  
-[GEPIA2](http://gepia2.cancer-pku.cn/)  
+[MERAV](http://merav.wi.mit.edu/)   
+a tool for comparing gene expression across human tissues and cell types
 
-[LncExpDB](https://bigd.big.ac.cn/lncexpdb/) 
+[LncExpDB](https://bigd.big.ac.cn/lncexpdb/)   
 Expression Database of Human Long non-coding RNAs  
+
+[GRNdb](http://www.grndb.com/)  
+gene regulatory networks  
+
+[GEPIA](http://gepia.cancer-pku.cn/)  
+[GEPIA2](http://gepia2.cancer-pku.cn/)   
