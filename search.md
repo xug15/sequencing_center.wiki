@@ -17,3 +17,8 @@ Mass Spectrometry cancer [Title/Abstract]) AND (("Nature"[Journal] OR"Nature com
 ```
 # GEO
 
+```sh
+(Ribosome profiling[Title]) AND HCT[Title]
+
+```
+
