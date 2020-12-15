@@ -13,8 +13,13 @@ gene regulatory networks
 decoding alternative polyadenylation across human tissues  
 
 [BloodSpot](http://servers.binf.ku.dk/bloodspot/)  
-a database of gene expression profiles and transcriptional programs for healthy and malignant haematopoiesis
+a database of gene expression profiles and transcriptional programs for healthy and malignant hematopoiesis
 
+[SCDevDB](https://scdevdb.deepomics.org) 
+A Database for Insights Into Single-Cell Gene Expression Profiles During Human Developmental Processes
+
+[HemaExplorer]((http://servers.binf.ku.dk/hemaexplorer)  
+a database of mRNA expression profiles in normal and malignant haematopoiesis
 
 [GEPIA](http://gepia.cancer-pku.cn/)  
 a web server for cancer and normal gene expression profiling and interactive analyses  
