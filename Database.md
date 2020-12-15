@@ -9,6 +9,10 @@ Expression Database of Human Long non-coding RNAs
 [GRNdb](http://www.grndb.com/)  
 gene regulatory networks  
 
+[APAatlas](https://hanlab.uth.edu/apa/)  
+decoding alternative polyadenylation across human tissues  
+
+
 [GEPIA](http://gepia.cancer-pku.cn/)  
 a web server for cancer and normal gene expression profiling and interactive analyses  
 
