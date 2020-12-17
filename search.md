@@ -19,6 +19,7 @@ genome biology immunity
 single cell
 spatial transcriptomics (DBiT-seq, slide-seq, HDST, 10x genomics future.)
 ATAC-seq
+machine learning
 
 
 # [GEO](https://www.ncbi.nlm.nih.gov/gds)
