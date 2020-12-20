@@ -54,6 +54,9 @@ Welcome to the sequencing_center wiki!
 
 * [[search]]   
 
+## Tensorflow
+
+* [[Install in windows10]]  
 
 
 ## Website
