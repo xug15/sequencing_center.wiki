@@ -1,5 +1,12 @@
 # install tensorflow from windows.
 
+# use Docker
+```sh
+
+docker pull tensorflow/tensorflow
+docker run -it --name tensorflow --rm -v d:/xugang:/tf/notebooks -p 8888:8888 tensorflow/tensorflow:latest-jupyte
+```
+
 [Install anaconda](https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/)
 
 * Search Anaconda Prompt 
