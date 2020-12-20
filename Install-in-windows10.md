@@ -6,7 +6,7 @@
 docker pull tensorflow/tensorflow:latest-jupyte
 docker run -it --name tensorflow --rm -v d:/xugang:/tf/notebooks -p 8888:8888 tensorflow/tensorflow:latest-jupyte
 # if need save
-docker commit tensorflow tensorflow/tensorflow:save
+docker commit tensorflow gangxu/tensorflow:save
  
 ```
 
