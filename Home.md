@@ -63,6 +63,7 @@ Welcome to the sequencing_center wiki!
 [[fast5_formate]]  
 [[Basecalling with Guppy]]  
 [[Data Quality Assessment]]  
+[[nanopore map]]
 
 
 ## Website
