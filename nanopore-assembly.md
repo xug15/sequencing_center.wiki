@@ -6,3 +6,51 @@ We are going to create an assembly with canu and evaluate it with a mapping to t
 * Assembly Graph inspection with bandage  
 * Quality control by mapping  
  
+# canu  
+## Generate corrected reads
+The correction stage selects the best overlaps to use for correction, estimates corrected read lengths, and generates corrected reads:
+```sh
+canu -correct -d ~/workdir/correct_small -p assembly genomeSize=3m useGrid=false -nanopore-raw ~/workdir/basecall_small/basecall.fastq.gz
+```
+It is also possible to run multiple correction rounds to eliminate errors. This has been done on a S. cerevisae dataset in the canu publication. We will not do this in this course due to time limitations, but a script to do this, would look like this:
+```sh
+COUNT=0
+ NAME=input.fasta
+ for i in `seq 1 10`; do
+ canu -correct -p asm -d round$i \
+ corOutCoverage=500 corMinCoverage=0 corMhapSensitivity=high \
+ genomeSize=12.1m -nanopore-raw $NAME
+ NAME="round$i/asm.correctedReads.fasta.gz"
+ COUNT=`expr $COUNT + 1`
+ done
+
+ canu -p asm -d asm genomeSize=12.1m -nanopore-corrected $NAME utgGraphDeviation=50
+batOptions=”-ca 500 -cp 50”
+done
+```
+## Generate and assemble trimmed reads
+The trimming stage identifies unsupported regions in the input and trims or splits reads to their longest supported range. The assembly stage makes a final pass to identify sequencing errors; constructs the best overlap graph (BOG); and outputs contigs, an assembly graph, and summary statistics:
+```sh
+canu -trim-assemble -d ~/workdir/assembly_small -p assembly genomeSize=2M useGrid=false -nanopore-corrected ~/workdir/correct_small/assembly.correctedReads.fasta.gz
+```
+After that is done, inspect the results. We can get a quick view on the number of generated contigs with:
+```sh
+grep '>' ~/workdir/assembly_small/assembly.contigs.fasta
+```
+If there is time, we start the actual assembly with all data now:
+```sh
+Group 1:
+canu -d ~/workdir/assembly -p assembly "genomeSize=4.3M" useGrid=false -nanopore-raw ~/workdir/basecall/basecall_trimmed.fastq.gz
+Group 2:
+canu -d ~/workdir/assembly -p assembly "genomeSize=6.8M" useGrid=false -nanopore-raw ~/workdir/basecall/basecall_trimmed.fastq.gz
+```
+Otherwise, copy the precomputed assembly with the complete dataset into your working directory:
+```sh
+cp -r ~/workdir/results/assembly/ ~/workdir/
+```
+and have a quick look on the number of contigs:
+```sh
+grep '>' ~/workdir/assembly/assembly.contigs.fasta
+```
+References
+[Canu](https://github.com/marbl/canu)
