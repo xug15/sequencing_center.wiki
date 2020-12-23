@@ -57,6 +57,7 @@ Welcome to the sequencing_center wiki!
 ## Tensorflow
 
 * [[Install in windows10]]  
+* [[Learning demo]]
 
 ## Nanopore technology
 
