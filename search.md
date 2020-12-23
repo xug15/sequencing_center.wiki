@@ -16,6 +16,11 @@ genome biology immunity
 
 ```
 
+* (nanopore [Title/Abstract] OR single molecule [Title/Abstract]) AND (("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal]))
+
+
+
+
 single cell
 spatial transcriptomics (DBiT-seq, slide-seq, HDST, 10x genomics future.)
 ATAC-seq
