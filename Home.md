@@ -58,6 +58,10 @@ Welcome to the sequencing_center wiki!
 
 * [[Install in windows10]]  
 
+## Nanopore technology
+
+[[Basecalling with Guppy]]  
+
 
 ## Website
 * [[web basic]]  
