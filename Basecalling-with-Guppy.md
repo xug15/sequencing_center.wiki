@@ -11,7 +11,8 @@ h5ls demo.fast5
 wk=output
 f5d=/home/xugang/data/ZJR-Nanopore/20201216ZJRlabDNA/no_sample/20201216_0929_MN32106_FAL37921_a6d8edba/fast5_pass
 data=/home/xugang/data/ZJR-Nanopore/20201216ZJRlabDNA/no_sample/20201216_0929_MN32106_FAL37921_a6d8edba/fast5_pass/barcode01/
-guppy_basecaller -i ${f5d}/ -s $wk/${i} --flowcell FLO-MIN106 --kit SQK-LSK109 --compress_fastq --recursive  --cpu_threads_per_caller 8
+guppy_basecaller -i ${f5d} -s $wk --flowcell FLO-MIN106 --kit SQK-LSK109 --compress_fastq --recursive  --cpu_threads_per_caller 8
+
 ```
 
 [script](https://gist.github.com/sirselim/2ebe2807112fae93809aa18f096dbb94)  
