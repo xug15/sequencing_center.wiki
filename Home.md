@@ -61,7 +61,8 @@ Welcome to the sequencing_center wiki!
 ## Nanopore technology
 
 [[fast5_formate]]  
-[[Basecalling with Guppy]] 
+[[Basecalling with Guppy]]  
+[[Data Quality Assessment]]  
 
 
 ## Website
