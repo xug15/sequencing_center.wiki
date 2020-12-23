@@ -64,6 +64,7 @@ Welcome to the sequencing_center wiki!
 [[Basecalling with Guppy]]  
 [[Data Quality Assessment]]  
 [[nanopore map]]
+[[nanopore assembly]]
 
 
 ## Website
