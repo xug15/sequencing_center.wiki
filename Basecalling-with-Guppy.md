@@ -1,3 +1,13 @@
+* h5dump -- Enables a user to examine the contents of an HDF5 file and dump those contents to an ASCII file.  
+* h5ls -- Lists specified features of HDF5 file contents.
+
+```sh
+h5dump demo.fast5
+h5ls demo.fast5
+
+```
+
+
 ```sh
 guppy_basecaller --print_workflows
 
