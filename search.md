@@ -17,7 +17,7 @@ genome biology immunity
 ```
 
 * Mass Spectrometry cancer [Title/Abstract])   
-* AND ("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal]) OR "Cell research"[Journal])
+* AND ("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal] OR "Cell research"[Journal])
 
 
 * (nanopore [Title/Abstract] OR single molecule [Title/Abstract]) AND  
