@@ -63,6 +63,7 @@ Welcome to the sequencing_center wiki!
 
 [[fast5_formate]]  
 [[Basecalling with Guppy]]  
+[adapter](https://github.com/rrwick/Porechop/releases/tag/v0.2.4)
 [[Data Quality Assessment]]  
 [[nanopore map]]  
 [[nanopore assembly]]  
