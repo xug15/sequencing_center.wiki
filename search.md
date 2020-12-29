@@ -7,7 +7,7 @@
 
 * (nanopore [Title/Abstract] OR single molecule [Title/Abstract] OR long-read sequencing [Title/Abstract]) AND 
 
-* ("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal] OR "Cell research"[Journal OR "Genome biology"[Journal] OR "Nature reviews. Genetics"[Journal] )
+* ("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal] OR "Cell research"[Journal OR "Genome biology"[Journal] OR "Nature reviews. Genetics"[Journal] OR "Nature reviews. Molecular cell biology"[Journal] )
 
 
 
