@@ -47,4 +47,11 @@ if [ -d "$FILE" ]; then
     echo "$FILE exists."
 fi
 
+depth=0
+
+if [ "$depth" -eq "0" ]; then
+   echo "false";
+   exit;
+fi
+
 ```
