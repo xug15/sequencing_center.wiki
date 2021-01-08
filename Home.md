@@ -49,7 +49,7 @@ Welcome to the sequencing_center wiki!
 * [[perl for loop]]  
 * [[Perl substring]]  
 * [[perl variable as variable]]  
-* [[add elements to an array]]  
+* [[perl: add elements to an array]]  
 
 ### [[Database]]  
 
