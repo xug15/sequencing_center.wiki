@@ -9,3 +9,11 @@ $lastname = substr($name, 6, 9);
 print "first name: $firstname\n";
 print "last name:  $lastname\n";
 ```
+
+```pl
+my $str1 = "1,2,3,4,5,6,7,8,9,0";
+my @array = split(/,/,$str1);
+print "@array\n";
+my $str2 = join('-',@array);
+print "$str2\n";
+```
