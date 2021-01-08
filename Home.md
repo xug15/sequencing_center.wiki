@@ -20,6 +20,7 @@ Welcome to the sequencing_center wiki!
 * [[bash string split]]  
 * [[bash replace string]]  
 * [[bash cut sort]]  
+* [[bash dynamic (variable) variable names]]  
 
 ## Bioinformatic languages
 
