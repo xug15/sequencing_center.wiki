@@ -4,7 +4,9 @@
 
 * (ribosome profiling [Title/Abstract] OR ribo-seq [Title/Abstract]) AND  
 
-* (Mass Spectrometry cancer [Title/Abstract]) AND     
+* (Mass Spectrometry cancer [Title/Abstract]) AND   
+
+* (diagnostics [Title/Abstract]) AND     
 
 * (methylation [Title/Abstract] OR Epigenetic [Title/Abstract]) AND 
 
