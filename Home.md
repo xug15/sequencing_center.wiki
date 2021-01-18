@@ -69,7 +69,8 @@ Welcome to the sequencing_center wiki!
 [[Data Quality Assessment]]  
 [[nanopore map]]  
 [[nanopore assembly]]  
-[[Annotating the genome with prokka]]
+[[Annotating the genome with prokka]]  
+[[h5py]]  
 
 
 ## Website
