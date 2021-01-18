@@ -14,8 +14,8 @@ dset[...] = np.arange(100)
 dset = f.create_dataset("mydataset", (100,), dtype='i')
 
 
+# read file
 
-import h5py
 f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
 
 list(f.keys())
