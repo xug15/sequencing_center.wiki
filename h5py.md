@@ -6,9 +6,16 @@ conda install h5py
 ```
 
 ```py
+# Appendix: Creating a file
+>>> import h5py
+>>> import numpy as np
+>>> f = h5py.File("/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5", "w")
+>>> dset = f.create_dataset("mydataset", (100,), dtype='i')
+
+
 
 >>> import h5py
->>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/miten_PC_DD_580_R7.3_ZYMO_mC_2_09_11_15_1851_1_ch25_file11_strand.fast5','r')
+>>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
 
 >>> list(f.keys())
 ['mydataset']
@@ -28,11 +35,8 @@ dtype('int32')
 >>> dset[0:100:10]
 array([ 0, 10, 20, 30, 40, 50, 60, 70, 80, 90])
 
-# Appendix: Creating a file
->>> import h5py
->>> import numpy as np
->>> f = h5py.File("/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5", "w")
->>> dset = f.create_dataset("mydataset", (100,), dtype='i')
+
+
 
 >>> import h5py
 >>> import numpy as np
