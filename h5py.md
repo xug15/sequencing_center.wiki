@@ -29,7 +29,7 @@ array([ 0, 10, 20, 30, 40, 50, 60, 70, 80, 90])
 # Appendix: Creating a file
 >>> import h5py
 >>> import numpy as np
->>> f = h5py.File("mytestfile.hdf5", "w")
+>>> f = h5py.File("/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5", "w")
 >>> dset = f.create_dataset("mydataset", (100,), dtype='i')
 
 >>> import h5py
