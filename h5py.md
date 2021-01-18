@@ -25,4 +25,17 @@ dtype('int32')
 10
 >>> dset[0:100:10]
 array([ 0, 10, 20, 30, 40, 50, 60, 70, 80, 90])
+
+# Appendix: Creating a file
+>>> import h5py
+>>> import numpy as np
+>>> f = h5py.File("mytestfile.hdf5", "w")
+>>> dset = f.create_dataset("mydataset", (100,), dtype='i')
+
+>>> import h5py
+>>> import numpy as np
+>>> with h5py.File("mytestfile.hdf5", "w") as f:
+>>> dset = f.create_dataset("mydataset", (100,), dtype='i')
+
+
 ```
