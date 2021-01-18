@@ -28,7 +28,20 @@ dset2.shape
 (100,)
 dset2.dtype
 dtype('int32')
+f2.close()
+# Groups and hierarchical organization
+f = h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5', 'a')
+grp = f.create_group("subgroup")
 
+dset2 = grp.create_dataset("another_dataset", (50,), dtype='f')
+dset2.name
 
+dset3 = f.create_dataset('subgroup2/dataset_three', (10,), dtype='i')
+dset3.name
+
+dataset_three = f['subgroup2/dataset_three']
+
+for name in f:
+   for name in f:
 
 ```
