@@ -35,13 +35,20 @@ grp = f.create_group("subgroup")
 
 dset2 = grp.create_dataset("another_dataset", (50,), dtype='f')
 dset2.name
+'/subgroup/another_dataset'
 
 dset3 = f.create_dataset('subgroup2/dataset_three', (10,), dtype='i')
 dset3.name
+'/subgroup2/dataset_three'
 
 dataset_three = f['subgroup2/dataset_three']
 
 for name in f:
    for name in f:
+
+...
+mydataset
+subgroup
+subgroup2
 
 ```
