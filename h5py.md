@@ -6,7 +6,7 @@ conda install h5py
 ```py
 
 >>> import h5py
->>> f = h5py.File('mytestfile.hdf5', 'r')
+>>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/miten_PC_DD_580_R7.3_ZYMO_mC_2_09_11_15_1851_1_ch25_file11_strand.fast5','r')
 
 >>> list(f.keys())
 ['mydataset']
