@@ -1,3 +1,5 @@
+
+[Quick Start Guide](https://docs.h5py.org/en/stable/quick.html#quick)
 ```sh
 conda install h5py
 /home/xugang/anaconda3/bin/python
