@@ -16,33 +16,18 @@ dset = f.create_dataset("mydataset", (100,), dtype='i')
 
 # read file
 
-f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
+f2=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
 
-list(f.keys())
+list(f2.keys())
 ['mydataset']
 
-dset = f['mydataset']
+dset2 = f2['mydataset']
 
-dset.shape
+dset2.shape
 (100,)
-dset.dtype
+dset2.dtype
 dtype('int32')
 
-dset[...] = np.arange(100)
-dset[0]
-0
-dset[10]
-10
-dset[0:100:10]
-array([ 0, 10, 20, 30, 40, 50, 60, 70, 80, 90])
-
-
-
-
-import h5py
-import numpy as np
-with h5py.File("mytestfile.hdf5", "w") as f:
-    dset = f.create_dataset("mydataset", (100,), dtype='i')
 
 
 ```
