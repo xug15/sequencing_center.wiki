@@ -51,4 +51,9 @@ mydataset
 subgroup
 subgroup2
 
+'subgroup' in f
+True
+'subgroup22' in f
+False
+
 ```
