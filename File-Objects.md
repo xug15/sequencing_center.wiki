@@ -1,9 +1,11 @@
-# File Objects
 
 ## List
 * [[h5py]]  
 * [[File Objects]]  
 
+# File Objects
+
+HDF5 files work generally like standard Python file objects. They support standard modes like r/w/a, and should be closed when they are no longer in use. However, there is obviously no concept of “text” vs “binary” mode.
 
 ```py
 f = h5py.File('myfile.hdf5','r')
