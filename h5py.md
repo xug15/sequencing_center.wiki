@@ -44,7 +44,7 @@ dset3.name
 dataset_three = f['subgroup2/dataset_three']
 
 for name in f:
-   for name in f:
+   print(name)
 
 ...
 mydataset
