@@ -33,6 +33,9 @@ f2.close()
 f = h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5', 'a')
 grp = f.create_group("subgroup")
 
+dset = f.create_dataset("mydataset", (100,), dtype='i')
+
+
 dset2 = grp.create_dataset("another_dataset", (50,), dtype='f')
 dset2.name
 '/subgroup/another_dataset'
@@ -64,5 +67,11 @@ subgroup
 subgroup/another_dataset
 subgroup2
 subgroup2/dataset_three
+# attributes
+dset.attrs['temperature'] = 99.5
+dset.attrs['temperature']
+99.5
+'temperature' in dset.attrs
+True
 
 ```
