@@ -56,4 +56,13 @@ True
 'subgroup22' in f
 False
 
+>>> def printname(name):
+...     print(name)
+...
+>>> f.visit(printname)
+subgroup
+subgroup/another_dataset
+subgroup2
+subgroup2/dataset_three
+
 ```
