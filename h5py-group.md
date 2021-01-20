@@ -38,3 +38,15 @@ New groups are easy to create:
 >>> grp3.name
 '/some/long'
 ```
+
+## Dict interface and links
+Groups implement a subset of the Python dictionary convention. They have methods like keys(), values() and support iteration. Most importantly, they support the indexing syntax, and standard exceptions:
+```py
+>>> myds = subgrp["MyDS"]
+>>> missing = subgrp["missing"]
+KeyError: "Name doesn't exist (Symbol table: Object not found)"
+# Objects can be deleted from the file using the standard syntax:
+
+>>> del subgroup["MyDataset"]
+```
+
