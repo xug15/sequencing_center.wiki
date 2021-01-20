@@ -42,6 +42,7 @@ New groups are easy to create:
 ## Dict interface and links
 Groups implement a subset of the Python dictionary convention. They have methods like keys(), values() and support iteration. Most importantly, they support the indexing syntax, and standard exceptions:
 ```py
+subgrp["MyDS"]='MyDS'
 >>> myds = subgrp["MyDS"]
 >>> missing = subgrp["missing"]
 KeyError: "Name doesn't exist (Symbol table: Object not found)"
