@@ -64,6 +64,7 @@ What happens when assigning an object to a name in the group? It depends on the 
 <HDF5 dataset "other name": shape (), type "<i8">
 
 # Note that this is not a copy of the dataset! Like hard links in a UNIX file system, objects in an HDF5 file can be stored in multiple # groups:
+ grp['other name'] == grp['name']
 
 >>> f["other name"] == f["name"]
 True
