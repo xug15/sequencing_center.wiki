@@ -24,3 +24,16 @@ To initialise a dataset, all you have to do is specify a name, shape, and option
 >>> dset = f.create_dataset("default", (100,))
 >>> dset = f.create_dataset("ints", (100,), dtype='i8')
 ```
+
+You may also initialize the dataset to an existing NumPy array by providing the data parameter:
+```py
+>>> arr = np.arange(100)
+>>> dset = f.create_dataset("init", data=arr)
+```
+
+
+
+
+
+
+
