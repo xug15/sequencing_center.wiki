@@ -6,6 +6,7 @@
 * [[h5py]]  
 * [[h5py File Objects]] 
 * [[h5py group]] 
+* [[h5py datasets]] 
 
 ## Install
 ```sh
