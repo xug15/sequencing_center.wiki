@@ -37,6 +37,31 @@ You may also initialize the dataset to an existing NumPy array by providing the 
 >>> dset = f.create_dataset("init", data=arr)
 ```
 
+## Reading & writing data
+HDF5 datasets re-use the NumPy slicing syntax to read and write to the file. Slice specifications are translated directly to HDF5 “hyperslab” selections, and are a fast and efficient way to access data in the file. The following slicing arguments are recognized:
+
+* Indices: anything that can be converted to a Python long  
+* Slices (i.e. [:] or [0:10])  
+* Field names, in the case of compound data  
+* At most one Ellipsis (...) object  
+* An empty tuple (()) to retrieve all data or scalar data  
+
+Here are a few examples (output omitted).
+```py
+>>> dset = f.create_dataset("MyDataset", (10,10,10), 'f')
+>>> dset[0,0,0]
+>>> dset[0,2:10,1:9:3]
+>>> dset[:,::2,5]
+>>> dset[0]
+>>> dset[1,5]
+>>> dset[0,...]
+>>> dset[...,6]
+>>> dset[()]
+```
+
+
+
+
 
 
 
