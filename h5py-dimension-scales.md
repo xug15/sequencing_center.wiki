@@ -21,7 +21,7 @@ The HDF5 library provides the H5DS API for working with dimension scales. H5py p
 ```py
 #f = File('foo.h5', 'w')
 f['data'] = np.ones((4, 3, 2), 'f')
-HDF5 allows the dimensions of data to be labeled, for example:
+# HDF5 allows the dimensions of data to be labeled, for example:
 
 f['data'].dims[0].label = 'z'
 f['data'].dims[2].label = 'x'
