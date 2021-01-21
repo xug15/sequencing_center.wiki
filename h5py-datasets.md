@@ -5,6 +5,7 @@
 * [[h5py File Objects]] 
 * [[h5py group]] 
 * [[h5py datasets]] 
+* [[h5py dimension scales]] 
 
 Datasets are very similar to NumPy arrays. They are homogeneous collections of data elements, with an immutable datatype and (hyper)rectangular shape. Unlike NumPy arrays, they support a variety of transparent storage features such as compression, error-detection, and chunked I/O.
 
