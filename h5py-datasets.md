@@ -81,7 +81,7 @@ Broadcasting is implemented using repeated hyperslab selections, and is safe to 
 ## Multiple indexing
 Indexing a dataset once loads a numpy array into memory. If you try to index it twice to write data, you may be surprised that nothing seems to have happened:
 ```py
->>> f = h5py.File('my_hdf5_file.h5', 'w')
+>>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/my_hdf5_file.h5','a')
 >>> dset = f.create_dataset("test", (2, 2))
 >>> dset[0][1] = 3.0  # No effect!
 >>> print(dset[0][1])
