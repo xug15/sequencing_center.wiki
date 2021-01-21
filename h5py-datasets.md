@@ -16,6 +16,12 @@ They are represented in h5py by a thin proxy class which supports familiar NumPy
 * dtype attribute  
 * nbytes attribute  
 
+```py
+>>> import h5py
+>>> import numpy as np
+>>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','a')
+```
+
 ## Creating datasets
 New datasets are created using either Group.create_dataset() or Group.require_dataset(). Existing datasets should be retrieved using the group indexing syntax (dset = group["name"]).
 
