@@ -5,6 +5,9 @@
 * [[h5py]]  
 * [[h5py File Objects]] 
 * [[h5py group]] 
+* [[h5py datasets]] 
+* [[h5py dimension scales]] 
+
 
 
 Groups are the container mechanism by which HDF5 files are organized. From a Python perspective, they operate somewhat like dictionaries. In this case the “keys” are the names of group members, and the “values” are the members themselves (Group and Dataset) objects.
