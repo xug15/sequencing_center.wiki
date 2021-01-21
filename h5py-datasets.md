@@ -73,6 +73,7 @@ To retrieve the contents of a scalar dataset, you can use the same syntax as in 
 For simple slicing, broadcasting is supported:
 ```py
 >>> dset[0,:,:] = np.arange(10)  # Broadcasts to (10,10)
+f.close()
 ```
 
 Broadcasting is implemented using repeated hyperslab selections, and is safe to use with very large target selections. It is supported for the above “simple” (integer, slice and ellipsis) slicing only.
