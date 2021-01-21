@@ -24,5 +24,5 @@ HDF5 ships with a variety of different low-level drivers, which map the logical 
 
 ```py
 f = h5py.File('myfile.hdf5', driver=<driver name>, <driver_kwds>)
-f2=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
+f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/mit.hdf5','r')
 ```
