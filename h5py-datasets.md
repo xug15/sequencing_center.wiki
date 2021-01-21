@@ -15,3 +15,12 @@ They are represented in h5py by a thin proxy class which supports familiar NumPy
 * ndim attribute  
 * dtype attribute  
 * nbytes attribute  
+
+## Creating datasets
+New datasets are created using either Group.create_dataset() or Group.require_dataset(). Existing datasets should be retrieved using the group indexing syntax (dset = group["name"]).
+
+To initialise a dataset, all you have to do is specify a name, shape, and optionally the data type (defaults to 'f'):
+```py
+>>> dset = f.create_dataset("default", (100,))
+>>> dset = f.create_dataset("ints", (100,), dtype='i8')
+```
