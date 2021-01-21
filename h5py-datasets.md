@@ -135,6 +135,18 @@ Any (or all) axes may also be marked as “unlimited”, in which case they may 
 ```py
 >>> dset = f.create_dataset("unlimited", (10, 10), maxshape=(None, 10))
 ```
+## Filter pipeline
+
+Chunked data may be transformed by the HDF5 filter pipeline. The most common use is applying transparent compression. Data is compressed on the way to disk, and automatically decompressed when read. Once the dataset is created with a particular compression filter applied, data may be read and written as normal with no special steps required.
+
+Enable compression with the compression keyword to Group.create_dataset():
+```py
+>>> dset = f.create_dataset("zipped", (100, 100), compression="gzip")
+# Options for each filter may be specified with compression_opts:
+
+>>> dset = f.create_dataset("zipped_max", (100, 100), compression="gzip", compression_opts=9)
+```
+
 
 
 
