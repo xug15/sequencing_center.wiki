@@ -1,7 +1,12 @@
 
 ## List
+
 * [[h5py]]  
-* [[h5py File Objects]]  
+* [[h5py File Objects]] 
+* [[h5py group]] 
+* [[h5py datasets]] 
+* [[h5py dimension scales]] 
+
 
 # File Objects
 
