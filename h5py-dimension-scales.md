@@ -8,11 +8,18 @@
 * [[h5py dimension scales]] 
 
 # Dimension Scales
+
+```py
+>>> import h5py
+>>> import numpy as np
+>>> f=h5py.File('/home/xugang/data/ZJR-Nanopore/tests/minion_test_reads/mC/foo.h5','a')
+```
+
 Datasets are multidimensional arrays. HDF5 provides support for labeling the dimensions and associating one or more “dimension scales” with each dimension. A dimension scale is simply another HDF5 dataset. In principle, the length of the multidimensional array along the dimension of interest should be equal to the length of the dimension scale, but HDF5 does not enforce this property.
 
 The HDF5 library provides the H5DS API for working with dimension scales. H5py provides low-level bindings to this API in h5py.h5ds. These low-level bindings are in turn used to provide a high-level interface through the Dataset.dims property. Suppose we have the following data file:
 ```py
-f = File('foo.h5', 'w')
+#f = File('foo.h5', 'w')
 f['data'] = np.ones((4, 3, 2), 'f')
 HDF5 allows the dimensions of data to be labeled, for example:
 
@@ -77,4 +84,5 @@ Nested dimension scales are not permitted: if a dataset has a dimension scale at
 ```py
 >>> f['data'].make_scale()
 RuntimeError: Unspecified error in H5DSset_scale (return value <0)
+f.close()
 ```
