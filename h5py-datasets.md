@@ -10,8 +10,8 @@ Datasets are very similar to NumPy arrays. They are homogeneous collections of d
 
 They are represented in h5py by a thin proxy class which supports familiar NumPy operations like slicing, along with a variety of descriptive attributes:
 
-shape attribute
-size attribute
-ndim attribute
-dtype attribute
-nbytes attribute
+* shape attribute  
+* size attribute  
+* ndim attribute  
+* dtype attribute  
+* nbytes attribute  
