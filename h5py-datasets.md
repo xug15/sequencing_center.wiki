@@ -59,9 +59,47 @@ Here are a few examples (output omitted).
 >>> dset[()]
 ```
 
+There’s more documentation on what parts of numpy’s fancy indexing are available in h5py.
 
+For compound data, it is advised to separate field names from the numeric slices:
+```py
+>>> dset.fields("FieldA")[:10]   # Read a single field
+>>> dset[:10]["FieldA"]          # Read all fields, select in NumPy
+```
+It is also possible to mix indexing and field names (dset[:10, "FieldA"]), but this might be removed in a future version of h5py.
 
+To retrieve the contents of a scalar dataset, you can use the same syntax as in NumPy: result = dset[()]. In other words, index into the dataset using an empty tuple.
 
+For simple slicing, broadcasting is supported:
+```py
+>>> dset[0,:,:] = np.arange(10)  # Broadcasts to (10,10)
+```
+
+Broadcasting is implemented using repeated hyperslab selections, and is safe to use with very large target selections. It is supported for the above “simple” (integer, slice and ellipsis) slicing only.
+
+## Multiple indexing
+Indexing a dataset once loads a numpy array into memory. If you try to index it twice to write data, you may be surprised that nothing seems to have happened:
+```py
+>>> f = h5py.File('my_hdf5_file.h5', 'w')
+>>> dset = f.create_dataset("test", (2, 2))
+>>> dset[0][1] = 3.0  # No effect!
+>>> print(dset[0][1])
+0.0
+```
+The assignment above only modifies the loaded array. It’s equivalent to this:
+```py
+>>> new_array = dset[0]
+>>> new_array[1] = 3.0
+>>> print(new_array[1])
+3.0
+>>> print(dset[0][1])
+0.0
+# To write to the dataset, combine the indexes in a single step:
+
+>>> dset[0, 1] = 3.0
+>>> print(dset[0, 1])
+3.0
+```
 
 
 
