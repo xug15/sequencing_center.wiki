@@ -145,6 +145,7 @@ Enable compression with the compression keyword to Group.create_dataset():
 # Options for each filter may be specified with compression_opts:
 
 >>> dset = f.create_dataset("zipped_max", (100, 100), compression="gzip", compression_opts=9)
+f.close()
 ```
 
 
