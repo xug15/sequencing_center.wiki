@@ -11,4 +11,6 @@ windows
 ```sh
 wsl -l -v
 wsl --set-default-version 2
+
+https://docs.microsoft.com/en-us/windows/wsl/install-win10
 ```
