@@ -44,6 +44,10 @@ Welcome to the sequencing_center wiki!
 * [[barplot without border and color]]  
 * [[r paste]]  
 
+### python
+* [[conda env]]  
+
+
 ### perl system 
 
 * [[max]]  
