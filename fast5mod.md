@@ -1,4 +1,6 @@
 
+[fast5mod](https://github.com/nanoporetech/fast5mod)
+
 ```sh
 
 conda create -n myenv python=3.6
