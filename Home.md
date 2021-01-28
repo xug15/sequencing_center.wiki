@@ -21,6 +21,7 @@ Welcome to the sequencing_center wiki!
 * [[bash replace string]]  
 * [[bash cut sort]]  
 * [[bash dynamic (variable) variable names]]  
+* [[Docker]]  
 
 ## Bioinformatic languages
 
