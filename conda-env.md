@@ -19,11 +19,11 @@ conda create -n myenv python=3.6
 
 # To activate this environment, use
 #
-#     $ conda activate myenv
+conda activate myenv
 #
 # To deactivate an active environment, use
 #
-#     $ conda deactivate
+conda deactivate
 ```
 To create an environment with a specific package:
 ```sh
