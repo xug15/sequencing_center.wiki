@@ -1,4 +1,7 @@
-pip3 install virtualenvwrapper
-virtualenv fast5mod --python=python3 --prompt "(fast5mod) "
-. fast5mod/bin/activate
+
+```sh
+conda create -n myenv python=3.6
+
 pip install fast5mod
+
+```
