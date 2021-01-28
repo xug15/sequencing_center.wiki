@@ -16,6 +16,14 @@ This creates the myenv environment in /envs/. No packages will be installed in t
 To create an environment with a specific version of Python:
 ```sh
 conda create -n myenv python=3.6
+
+# To activate this environment, use
+#
+#     $ conda activate myenv
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
 ```
 To create an environment with a specific package:
 ```sh
