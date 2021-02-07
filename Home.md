@@ -77,7 +77,7 @@ Welcome to the sequencing_center wiki!
 [[Annotating the genome with prokka]]  
 [[h5py]]  
 [[fast5mod]]  
-[megalodon](https://github.com/nanoporetech/megalodon)  
+[[megalodon]] 
 
 
 ## Website
