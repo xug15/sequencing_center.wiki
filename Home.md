@@ -52,6 +52,7 @@ Welcome to the sequencing_center wiki!
 ### perl system 
 
 * [[max]]  
+* [[perl split join ]]  
 * [[perl for loop]]  
 * [[Perl substring]]  
 * [[perl variable as variable]]  
