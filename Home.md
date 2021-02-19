@@ -48,6 +48,7 @@ Welcome to the sequencing_center wiki!
 ### python
 * [[conda env]]  
 
+### [[awk]]
 
 ### perl system 
 
