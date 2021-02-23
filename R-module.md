@@ -102,6 +102,11 @@ strsplit(strValue, "[0123456789]+")
 [[1]]
 [1] "Rose"  "Lily"  "Bob"   "Max"   "David" "Amy" 
 
+str1 <- "word1.word2"
+
+strsplit(str1, ".", fixed = TRUE)  ## Add fixed = TRUE
+strsplit(str1, "[.]")              ## Make use of character classes
+strsplit(str1, "\\.")              ## Escape special characters
 
 ```
 
