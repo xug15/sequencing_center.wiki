@@ -36,6 +36,7 @@ Welcome to the sequencing_center wiki!
 
 ### R system
 * [[R module]]  
+* [[R demo]]  
 * [[R file path]]  
 * [[R order dataframe by column.]]  
 * [[r install]]
