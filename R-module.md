@@ -86,6 +86,18 @@ if("Truth" %in% x) {
 
 # split 
 ```R
+#Rscript extract.R dnvsctrl_fc.csv.2.csv
+args=commandArgs(trailingOnly=T)
+print(args)
+#"dnvsctrl_fc.csv.2.csv"
+namearray=strsplit(args[1],'\\.')[[1]]
+print(namearray)
+#[1] "dnvsctrl_fc" "csv"         "2"           "csv"
+print(length(namearray))
+[1] 4
+print(namearray[1])
+# "dnvsctrl_fc"
+
 strValue <- "Hello World Henry"
 strsplit(strValue, " ")
  #results
