@@ -70,3 +70,58 @@ pdf('/WORK/teaching/project/xuzhiyu/b6_xtail/conrol_heatvolcano.pdf',width=6,hei
 volcanoPlot(test.results)
 dev.off()
 ```
+
+# if
+```R
+x <- c("what","is","truth")
+
+if("Truth" %in% x) {
+   print("Truth is found the first time")
+} else if ("truth" %in% x) {
+   print("truth is found the second time")
+} else {
+   print("No truth found")
+}//原文出自【易百教程】，商业转载请联系作者获得授权，非商业请保留原文链接：https://www.yiibai.com/r/r_if_else_statement.html
+```
+
+# split 
+```R
+strValue <- "Hello World Henry"
+strsplit(strValue, " ")
+ #results
+[[1]]
+[1] "Hello" "World" "Henry"
+
+strValue <- "Rose,Lily,Bob,Max,David;Amy"
+strsplit(strValue, "[,;]")
+[[1]]
+[1] "Rose"  "Lily"  "Bob"   "Max"   "David" "Amy"  
+
+strValue <- "Rose78Lily23Bob34Max23David45Amy56"
+strsplit(strValue, "[0123456789]+")
+[[1]]
+[1] "Rose"  "Lily"  "Bob"   "Max"   "David" "Amy" 
+
+
+```
+
+## paste
+```R
+# Example R program to concatenate two strings
+ 
+str1 = 'Hello'
+str2 = 'World!'
+ 
+# concatenate two strings using paste function
+result = paste(str1,str2,sep=" ")
+ 
+print (result)
+
+[1] "Hello World!"
+```
+
+
+
+
+
+
