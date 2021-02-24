@@ -45,6 +45,7 @@ Welcome to the sequencing_center wiki!
 * [[R function]] 
 * [[barplot without border and color]]  
 * [[r paste]]  
+* [[volcano plot]]  
 
 ### python
 * [[conda env]]  
