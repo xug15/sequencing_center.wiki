@@ -8,6 +8,8 @@
 
 * (diagnostics [Title/Abstract]) AND     
 
+* (circRNA* [Title/Abstract] or Circular RNA [Title/Abstract] or ciRNA* [Title/Abstract]) AND   
+
 * (methylation [Title/Abstract] OR Epigenetic [Title/Abstract]) AND 
 * (open reading frame* [Title/Abstract] ) AND ("Nature"[Journal] OR"Nature communications" [Journal] OR "Nature biotechnology"[Journal] OR "Nature medicine"[Journal] OR "Nature genetics"[Journal] OR "Cell"[Journal] OR "Science (New York, N.Y.)"[Journal] OR "Cell research"[Journal OR "Genome biology"[Journal] OR "Nature reviews. Genetics"[Journal] OR "Nature reviews. Molecular cell biology"[Journal] OR "Nature methods"[Journal] OR "Nature Genetics"[Journal] OR "Nucleic Acids Research"[Journal] OR "Nature Protocols"[Journal] OR "Bioinformatics"[Journal] OR "BMC bioinformatics"[Journal] OR "Bioinformatics (Oxford, England)"[Journal] OR "Briefings in bioinformatics"[Journal] OR "IEEE ACM transactions on computational biology and bioinformatics"[Journal] OR "Briefings in bioinformatics"[Journal] OR "Plant physiology"[Journal] OR "The Plant cell"[Journal] OR "Nature plants"[Journal] OR "Molecular cell"[Journal] OR "Developmental cell"[Journal] OR "Cell host microbe"[Journal] )
 
