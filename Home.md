@@ -83,6 +83,9 @@ Welcome to the sequencing_center wiki!
 [[fast5mod]]  
 [[megalodon]] 
 
+## circRNA
+* [[CIRCexplorer2]]
+
 
 ## Website
 * [[web basic]]  
