@@ -32,6 +32,31 @@
 
 hg19.fa is genome sequence in FASTA format.
 
+## circularRNA_known.txt
+See details in the example file
+
+|Field|	Description|
+|chrom	|Chromosome|
+|start	|Start of junction|
+|end	|End of junction|
+|name	|Circular RNA/Junction reads|
+|score	|Flag to indicate realignment of fusion junctions|
+|strand	|+ or - for strand|
+|thickStart	|No meaning|
+|thickEnd	|No meaning|
+|itemRgb	|0,0,0|
+|exonCount	|Number of exons|
+|exonSizes	|Exon sizes|
+|exonOffsets	|Exon offsets|
+|readNumber	|Number of junction reads|
+|circType	|‘Yes’ for ciRNA, and ‘No’ for circRNA (before 1.1.0); ‘circRNA’ or ‘ciRNA’ (after 1.1.1)|
+|geneName	|Name of gene|
+|isoformName	|Name of isoform|
+|exonIndex/intronIndex	|Index (start from 1) of exon (for circRNA) or intron (for ciRNA) in given isoform (newly added in 1.1.6)|
+|flankIntron	|Left intron/Right intron|
+
+
+
 
 
 
