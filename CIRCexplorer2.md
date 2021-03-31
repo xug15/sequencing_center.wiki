@@ -36,6 +36,7 @@ hg19.fa is genome sequence in FASTA format.
 See details in the example file
 
 |Field|	Description|
+|-|-|
 |chrom	|Chromosome|
 |start	|Start of junction|
 |end	|End of junction|
