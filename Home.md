@@ -87,7 +87,8 @@ Welcome to the sequencing_center wiki!
 [[megalodon]] 
 
 ## circRNA
-* [[CIRCexplorer2]]
+* [[CIRCexplorer2]]  
+* [[find_circ]]  
 
 
 ## Website
