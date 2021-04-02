@@ -89,6 +89,7 @@ Welcome to the sequencing_center wiki!
 ## circRNA
 * [[CIRCexplorer2]]  
 * [[find_circ]]  
+* [[CIRI]]
 
 
 ## Website
