@@ -1,7 +1,7 @@
 ```sh
 awk   '{if($7=="protein_coding") {print $0}}' ribocode.txt  | cut -f 7
 
-awk '{print $1."\t".$3}' file   #打印第一和第三列
+awk '{print $1"\t"$3}' file   #打印第一和第三列
 
 awk '{print $0}' file    #打印所有列
 awk '{print $1}' file  #打印第一列
