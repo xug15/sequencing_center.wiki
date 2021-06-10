@@ -99,3 +99,5 @@ Welcome to the sequencing_center wiki!
 * [[Move hub database to 27]]
 * [[image to svg]]  
 * [[venn]]  
+
+[[RPKM, FPKM and TPM, clearly explained]]
