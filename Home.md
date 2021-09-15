@@ -27,6 +27,8 @@ Welcome to the sequencing_center wiki!
 
 ## Bioinformatic languages
 
+* [[genome annotation]]
+
 ### Pipeline
 * [[xtail]]
 * [[correlation]]
