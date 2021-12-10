@@ -50,6 +50,7 @@ Welcome to the sequencing_center wiki!
 * [[barplot without border and color]]  
 * [[r paste]]  
 * [[volcano plot]]  
+* [[R save RData]]  
 
 ### python
 * [[conda env]]  
