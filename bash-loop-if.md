@@ -65,5 +65,10 @@ elif [ "$seconds" -gt 0 ]; then
 else
    echo "Unknown parameter"
 fi
-
+-eq # Equal
+-ne # Not equal
+-lt # Less than
+-le # Less than or equal
+-gt # Greater than
+-ge # Greater than or equal
 ```
