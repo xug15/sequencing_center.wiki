@@ -4,6 +4,10 @@ To create an environment:
 ```sh
 conda create --name myenv
 ```
+
+```sh
+run -n albacore read_fast5_basecaller.py -h
+```
 Note
 
 Replace myenv with the environment name.
