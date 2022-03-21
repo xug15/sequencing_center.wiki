@@ -6,7 +6,7 @@ conda create --name myenv
 ```
 
 ```sh
-run -n albacore read_fast5_basecaller.py -h
+conda run -n albacore read_fast5_basecaller.py -h
 ```
 ```sh
 conda create --name ribomineren
@@ -14,7 +14,8 @@ conda activate ribomineren
 conda install -c bioconda ribominer
 # process [y]
 conda deactivate
-run -n ribomineren MetageneAnalysisForTheWholeRegions -h
+# we use conda run command, the -n use the environment name and after the command is the MetageneAnalysisForWholeRegions.
+conda run -n ribomineren MetageneAnalysisForTheWholeRegions -h
 
 ```
 Note
