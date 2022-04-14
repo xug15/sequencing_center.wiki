@@ -13,4 +13,6 @@ awk -F ":" '{print $1, $3}'  #以“:”为分隔符分割列，然后打印第�
 
 awk -F: '{if($1=="root") {print $0}}' /etc/passwd 
 
+awk -F "\t" -v OFS='.' '{print $2,$3,$4,$5}' b1.meta.tsv
+
 ```
